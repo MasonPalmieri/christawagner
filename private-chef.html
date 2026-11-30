@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QT7M15L12M"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QT7M15L12M');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christa's Table — In-Home Private Chef · Providence, Boston &amp; Cape Cod</title>
+  <meta name="description" content="Christa's Table is an in-home private chef experience across Greater Providence, Greater Boston, the South Shore and Cape Cod. Custom menus, grocery shopping, cooking, serving and a spotless kitchen — you just host.">
+  <meta property="og:title" content="Christa's Table — In-Home Private Chef">
+  <meta property="og:description" content="Dinner parties, date nights and celebrations, cooked in your home. Custom menus, shopping, service and cleanup included.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://christawagner.com/private-chef.html">
+  <meta property="og:image" content="https://christawagner.com/assets/chef-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://christawagner.com/private-chef.html">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=zodiak@300,400,500,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --text-xs:clamp(.75rem,.7rem + .25vw,.8125rem);
+      --text-sm:clamp(.875rem,.82rem + .3vw,.9375rem);
+      --text-base:clamp(1rem,.96rem + .2vw,1.0625rem);
+      --text-lg:clamp(1.125rem,1rem + .6vw,1.375rem);
+      --text-xl:clamp(1.5rem,1.15rem + 1.4vw,2.25rem);
+      --text-2xl:clamp(2rem,1.3rem + 2.8vw,3.5rem);
+      --text-hero:clamp(2.75rem,1.4rem + 5.2vw,6rem);
+      --font-display:'Zodiak',Georgia,serif;
+      --font-body:'Satoshi','Helvetica Neue',sans-serif;
+      --ink:#1D1F1A;          /* deep olive-black */
+      --ink-2:#262920;
+      --cream:#F7F2EA;
+      --cream-2:#EFE8DC;
+      --paper:#FBF8F3;
+      --text:#2C2926;
+      --muted:#6B6560;
+      --on-ink:#EFE8DC;
+      --on-ink-muted:#B5AE9F;
+      --terra:#B5694C;
+      --terra-hover:#9E5A3F;
+      --brass:#BC9A62;
+      --line:#E3DCCF;
+      --line-ink:rgba(239,232,220,.14);
+      --ease:cubic-bezier(.16,1,.3,1);
+      --wrap:1240px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+    body{overflow-x:clip;font-family:var(--font-body);font-size:var(--text-base);line-height:1.65;color:var(--text);background:var(--paper);-webkit-font-smoothing:antialiased}
+    img{display:block;max-width:100%;height:auto}
+    a{color:inherit}
+    button,input,select,textarea{font:inherit;color:inherit}
+    .wrap{max-width:var(--wrap);margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+    .eyebrow{font-size:var(--text-xs);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--terra)}
+    .hero .eyebrow{color:var(--brass)}
+    .on-ink .eyebrow{color:var(--brass)}
+    h1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+    h2{font-size:var(--text-2xl)}
+    h2 em,h1 em{font-style:italic;font-weight:300}
+    p{text-wrap:pretty;max-width:66ch}
+    .on-ink{background:var(--ink);color:var(--on-ink)}
+    .on-ink p{color:var(--on-ink-muted)}
+    section{padding:clamp(4.5rem,9vw,8.5rem) 0}
+
+    /* Buttons */
+    .btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.75rem;border-radius:999px;font-size:var(--text-sm);font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease)}
+    .btn:active{transform:translateY(1px)}
+    .btn--terra{background:var(--terra);color:#fff}
+    .btn--terra:hover{background:var(--terra-hover)}
+    .btn--ghost{border-color:rgba(239,232,220,.45);color:var(--on-ink)}
+    .btn--ghost:hover{background:rgba(239,232,220,.1)}
+    .btn svg{width:16px;height:16px}
+
+    /* Header */
+    .hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s var(--ease),box-shadow .3s var(--ease)}
+    .hdr__in{display:flex;align-items:center;justify-content:space-between;height:76px}
+    .hdr__logo{font-family:var(--font-display);font-size:1.35rem;text-decoration:none;color:var(--on-ink);letter-spacing:-.01em}
+    .hdr__logo span{font-style:italic;font-weight:300}
+    .hdr__nav{display:flex;align-items:center;gap:2rem}
+    .hdr__nav a.l{font-size:var(--text-xs);font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--on-ink-muted);transition:color .2s}
+    .hdr__nav a.l:hover{color:var(--on-ink)}
+    .hdr .btn{padding:.7rem 1.25rem;font-size:var(--text-xs)}
+    .hdr.is-solid{background:rgba(29,31,26,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line-ink)}
+    @media (max-width:860px){.hdr__nav a.l{display:none}}
+
+    /* Hero */
+    .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:0 0 clamp(3rem,7vw,6rem);color:var(--on-ink);background:var(--ink);overflow:hidden}
+    .hero__img{position:absolute;inset:0}
+    .hero__img img{width:100%;height:100%;object-fit:cover;object-position:center 55%;transform:scale(1.04);animation:settle 2.4s var(--ease) forwards}
+    @keyframes settle{to{transform:scale(1)}}
+    .hero__img::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,21,17,.82) 0%,rgba(20,21,17,.55) 40%,rgba(20,21,17,.1) 75%),linear-gradient(180deg,rgba(20,21,17,.5) 0%,rgba(20,21,17,0) 25%,rgba(20,21,17,.35) 70%,rgba(20,21,17,.9) 100%)}
+    @media (max-width:700px){.hero__img img{object-position:70% center}.hero__img::after{background:linear-gradient(180deg,rgba(20,21,17,.55) 0%,rgba(20,21,17,.7) 40%,rgba(20,21,17,.85) 70%,rgba(20,21,17,.95) 100%)}}
+    .hero__c{position:relative;z-index:1;width:100%}
+    .hero h1{font-size:var(--text-hero);max-width:14ch;margin:1rem 0 1.5rem}
+    .hero p.lede{font-size:var(--text-lg);color:#EDE6D8;max-width:46ch;line-height:1.5}
+    .hero__ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.25rem}
+    .hero__meta{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line-ink);font-size:var(--text-xs);letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-muted)}
+    .hero__meta b{color:var(--on-ink);font-weight:500}
+
+    /* Intro */
+    .intro__grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:center}
+    .intro h2{margin:1rem 0 1.5rem}
+    .intro p+p{margin-top:1rem}
+    .intro p{color:var(--muted)}
+    .intro__sig{margin-top:2rem;font-family:var(--font-display);font-style:italic;font-weight:300;font-size:var(--text-xl);color:var(--text)}
+    .intro__img{position:relative}
+    .intro__img img{border-radius:2px;aspect-ratio:4/5;object-fit:cover;width:100%}
+    .intro__tag{position:absolute;left:-1.5rem;bottom:2rem;background:var(--paper);padding:1.1rem 1.4rem;box-shadow:0 18px 40px rgba(29,31,26,.14);max-width:16rem}
+    .intro__tag b{display:block;font-family:var(--font-display);font-weight:400;font-size:var(--text-lg)}
+    .intro__tag span{font-size:var(--text-xs);color:var(--muted);letter-spacing:.06em}
+    @media (max-width:860px){.intro__grid{grid-template-columns:1fr}.intro__tag{left:1rem}}
+
+    /* Promise strip */
+    .promise{padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--cream)}
+    .promise__row{display:grid;grid-template-columns:repeat(4,1fr)}
+    .promise__i{padding:2.25rem 1.5rem;border-left:1px solid var(--line)}
+    .promise__i:first-child{border-left:0}
+    .promise__i b{display:block;font-family:var(--font-display);font-weight:400;font-size:var(--text-lg);margin-bottom:.35rem}
+    .promise__i span{font-size:var(--text-sm);color:var(--muted)}
+    @media (max-width:860px){.promise__row{grid-template-columns:1fr 1fr}.promise__i:nth-child(3){border-left:0}.promise__i:nth-child(n+3){border-top:1px solid var(--line)}}
+    @media (max-width:480px){.promise__row{grid-template-columns:1fr}.promise__i{border-left:0;border-top:1px solid var(--line)}.promise__i:first-child{border-top:0}}
+
+    /* Experiences */
+    .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(2.5rem,5vw,4rem)}
+    .sec-head h2{margin-top:.9rem;max-width:18ch}
+    .sec-head p{max-width:40ch}
+    .exp__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-ink);border:1px solid var(--line-ink)}
+    .exp{background:var(--ink);padding:clamp(1.75rem,3vw,2.5rem);display:flex;flex-direction:column;min-height:100%}
+    .exp--feat{background:var(--ink-2)}
+    .exp__n{font-family:var(--font-display);font-style:italic;font-weight:300;color:var(--brass);font-size:var(--text-lg)}
+    .exp h3{font-size:var(--text-xl);margin:1.25rem 0 .5rem;color:var(--on-ink)}
+    .exp__who{font-size:var(--text-xs);letter-spacing:.16em;text-transform:uppercase;color:var(--on-ink-muted)}
+    .exp p.d{margin:1.25rem 0 1.5rem;font-size:var(--text-sm)}
+    .exp ul{list-style:none;display:grid;gap:.55rem;margin-bottom:2rem;font-size:var(--text-sm);color:var(--on-ink)}
+    .exp li{display:flex;gap:.65rem}
+    .exp li::before{content:'';flex:none;width:5px;height:5px;margin-top:.62em;background:var(--brass);border-radius:50%}
+    .exp__price{margin-top:auto;padding-top:1.5rem;border-top:1px solid var(--line-ink);display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+    .exp__price b{font-family:var(--font-display);font-weight:400;font-size:var(--text-xl);color:var(--on-ink);white-space:nowrap}
+    .exp__price b small{font-size:.55em;font-family:var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--on-ink-muted);margin-right:.35em;vertical-align:middle}
+    .exp__price span{font-size:var(--text-xs);color:var(--on-ink-muted);letter-spacing:.06em;text-align:right}
+    .exp__badge{align-self:flex-start;margin-bottom:1rem;font-size:.6875rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);background:var(--brass);padding:.3rem .7rem;border-radius:999px}
+    @media (max-width:960px){.exp__grid{grid-template-columns:1fr}}
+    .exp__note{margin-top:1.5rem;font-size:var(--text-xs);color:var(--on-ink-muted);letter-spacing:.04em}
+
+    /* Process */
+    .proc__grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2.5rem,6vw,6rem);align-items:start}
+    .proc__img{position:sticky;top:110px}
+    .proc__img img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:2px}
+    .proc__img figcaption{margin-top:.75rem;font-size:var(--text-xs);color:var(--muted);letter-spacing:.06em}
+    .steps{list-style:none;counter-reset:s;margin-top:2.5rem}
+    .step{counter-increment:s;display:grid;grid-template-columns:3.25rem 1fr;gap:1.25rem;padding:1.75rem 0;border-top:1px solid var(--line)}
+    .step:last-child{border-bottom:1px solid var(--line)}
+    .step::before{content:counter(s,decimal-leading-zero);font-family:var(--font-display);font-style:italic;font-weight:300;font-size:var(--text-xl);color:var(--terra);line-height:1}
+    .step h3{font-size:var(--text-lg);margin-bottom:.4rem}
+    .step p{color:var(--muted);font-size:var(--text-sm)}
+    @media (max-width:860px){.proc__grid{grid-template-columns:1fr}.proc__img{position:static}}
+
+    /* Menus */
+    .menus{background:var(--cream)}
+    .menu__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+    .menu{background:var(--paper);border:1px solid var(--line);padding:clamp(1.75rem,3vw,2.5rem) clamp(1.5rem,2.5vw,2.25rem);text-align:center;position:relative}
+    .menu::before{content:'';position:absolute;inset:8px;border:1px solid var(--line);pointer-events:none}
+    .menu__season{font-size:var(--text-xs);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--terra)}
+    .menu h3{font-size:var(--text-xl);margin:.6rem 0 1.5rem;font-style:italic;font-weight:300}
+    .menu dl{display:grid;gap:1.1rem}
+    .menu dt{font-size:.6875rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+    .menu dd{font-family:var(--font-display);font-size:var(--text-base);line-height:1.4;margin-top:.2rem}
+    .menu__orn{width:28px;height:1px;background:var(--brass);margin:0 auto}
+    @media (max-width:960px){.menu__grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
+    .menus__note{text-align:center;margin:2.5rem auto 0;color:var(--muted);font-size:var(--text-sm)}
+
+    /* Included + add-ons */
+    .inc__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,6rem)}
+    .inc h2{margin:.9rem 0 2rem}
+    .inc__list{list-style:none;display:grid;gap:1.25rem}
+    .inc__list li{display:grid;grid-template-columns:1.75rem 1fr;gap:.75rem}
+    .inc__list svg{width:20px;height:20px;color:var(--terra);margin-top:.2rem}
+    .inc__list b{display:block;font-weight:700;font-size:var(--text-base)}
+    .inc__list span{color:var(--muted);font-size:var(--text-sm)}
+    .addons{border:1px solid var(--line);background:var(--cream)}
+    .addon{display:flex;justify-content:space-between;gap:1.5rem;padding:1.25rem 1.5rem;border-top:1px solid var(--line)}
+    .addon:first-of-type{border-top:0}
+    .addon b{display:block;font-weight:700;font-size:var(--text-sm)}
+    .addon span{color:var(--muted);font-size:var(--text-sm)}
+    .addon i{font-style:normal;font-family:var(--font-display);font-size:var(--text-base);white-space:nowrap;color:var(--text)}
+    .addons__h{padding:1.25rem 1.5rem;background:var(--ink);color:var(--on-ink);display:flex;justify-content:space-between;align-items:center}
+    .addons__h h3{font-size:var(--text-lg)}
+    .addons__h span{font-size:var(--text-xs);letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+    @media (max-width:860px){.inc__grid{grid-template-columns:1fr}}
+
+    /* Gallery band */
+    .band{padding:0;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:4px;background:var(--ink)}
+    .band img{width:100%;height:clamp(220px,32vw,460px);object-fit:cover}
+    @media (max-width:700px){.band{grid-template-columns:1fr 1fr}.band img:first-child{grid-column:1/-1}}
+
+    /* Service area */
+    .area__grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2.5rem,6vw,6rem);align-items:center}
+    .area h2{margin:.9rem 0 1.25rem}
+    .regions{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-ink);border:1px solid var(--line-ink)}
+    .region{background:var(--ink);padding:1.5rem}
+    .region b{display:block;font-family:var(--font-display);font-weight:400;font-size:var(--text-lg);color:var(--on-ink);margin-bottom:.35rem}
+    .region span{font-size:var(--text-sm);color:var(--on-ink-muted);line-height:1.5;display:block}
+    .region em{display:inline-block;margin-top:.75rem;font-style:normal;font-size:.6875rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+    @media (max-width:860px){.area__grid{grid-template-columns:1fr}}
+    @media (max-width:480px){.regions{grid-template-columns:1fr}}
+
+    /* FAQ */
+    .faq__grid{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(2.5rem,6vw,6rem)}
+    .faq h2{margin-top:.9rem}
+    details{border-top:1px solid var(--line)}
+    details:last-child{border-bottom:1px solid var(--line)}
+    summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1.5rem;padding:1.4rem 0;font-family:var(--font-display);font-size:var(--text-lg)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'+';font-family:var(--font-body);font-weight:300;font-size:1.5rem;line-height:1;color:var(--terra);transition:transform .25s var(--ease)}
+    details[open] summary::after{transform:rotate(45deg)}
+    details p{padding:0 0 1.5rem;color:var(--muted);font-size:var(--text-sm)}
+    @media (max-width:860px){.faq__grid{grid-template-columns:1fr}}
+
+    /* Inquiry */
+    .inq__grid{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(2.5rem,6vw,6rem);align-items:start}
+    .inq h2{margin:.9rem 0 1.25rem}
+    .inq__aside p+p{margin-top:1rem}
+    .inq__contact{margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line-ink);font-size:var(--text-sm);color:var(--on-ink-muted)}
+    .inq__contact a{color:var(--on-ink);text-underline-offset:3px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.25rem}
+    .f{display:flex;flex-direction:column;gap:.45rem}
+    .f--full{grid-column:1/-1}
+    label,.f legend{font-size:var(--text-xs);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-muted)}
+    input,select,textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(239,232,220,.3);padding:.7rem 0;color:var(--on-ink);font-size:var(--text-base);border-radius:0;transition:border-color .2s}
+    select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23BC9A62' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .25rem center;padding-right:1.5rem}
+    select option{color:var(--text);background:var(--paper)}
+    input::placeholder,textarea::placeholder{color:rgba(239,232,220,.35)}
+    input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--brass)}
+    input[type=date]{color-scheme:dark}
+    textarea{resize:vertical;min-height:110px}
+    fieldset{border:0;grid-column:1/-1}
+    .f legend{margin-bottom:.8rem}
+    .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+    .chip{position:relative;text-transform:none;letter-spacing:0;font-weight:400}
+    .chip input{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
+    .chip span{display:inline-block;padding:.5rem 1rem;border:1px solid rgba(239,232,220,.28);border-radius:999px;font-size:var(--text-sm);color:var(--on-ink-muted);cursor:pointer;transition:all .2s var(--ease)}
+    .chip input:checked+span{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+    .chip input:focus-visible+span{outline:2px solid var(--brass);outline-offset:2px}
+    .honey{position:absolute;left:-9999px}
+    .form__foot{grid-column:1/-1;display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;margin-top:.75rem}
+    .form__foot small{font-size:var(--text-xs);color:var(--on-ink-muted)}
+    .status{grid-column:1/-1;display:none;padding:1rem 1.25rem;font-size:var(--text-sm);border:1px solid var(--line-ink)}
+    .status.ok{display:block;border-color:var(--brass);color:var(--on-ink)}
+    .status.err{display:block;border-color:#C96F5B;color:#F2C9BF}
+    @media (max-width:860px){.inq__grid{grid-template-columns:1fr}}
+    @media (max-width:560px){form{grid-template-columns:1fr}}
+
+    /* Footer */
+    .ftr{background:var(--ink);color:var(--on-ink-muted);border-top:1px solid var(--line-ink);padding:2.5rem 0;font-size:var(--text-xs);letter-spacing:.06em}
+    .ftr__in{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    .ftr a{color:var(--on-ink-muted);text-decoration:none}
+    .ftr a:hover{color:var(--on-ink)}
+    .ftr__links{display:flex;gap:1.5rem;flex-wrap:wrap}
+
+    /* Reveal */
+    .rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+    .rv.in{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero__img img{animation:none;transform:none}html{scroll-behavior:auto}}
+    :focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+  </style>
+</head>
+<body>
+  <header class="hdr" id="hdr">
+    <div class="wrap hdr__in">
+      <a href="#top" class="hdr__logo" aria-label="Christa's Table home">Christa's <span>Table</span></a>
+      <nav class="hdr__nav" aria-label="Private chef navigation">
+        <a class="l" href="#experiences">Experiences</a>
+        <a class="l" href="#menus">Menus</a>
+        <a class="l" href="#area">Service Area</a>
+        <a class="l" href="#faq">FAQ</a>
+        <a class="l" href="index.html">Christa Wagner</a>
+        <a class="btn btn--terra" href="#inquire">Inquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__img"><img src="assets/chef-hero.jpg" alt="Candlelit dinner party table set in a historic New England dining room" width="1800" height="1012" fetchpriority="high"></div>
+      <div class="wrap hero__c">
+        <p class="eyebrow">In-Home Private Chef · Now Booking</p>
+        <h1>A private chef, <em>at your table.</em></h1>
+        <p class="lede">Dinner parties, date nights and small celebrations, cooked in your home by Christa Wagner. I plan the menu, shop the market, cook, serve and leave your kitchen spotless. You just host.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--terra" href="#inquire">Check your date
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost" href="#experiences">See experiences</a>
+        </div>
+        <div class="hero__meta">
+          <span><b>Greater Providence</b></span>
+          <span><b>Greater Boston</b></span>
+          <span><b>South Shore</b></span>
+          <span><b>Cape Cod</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="intro">
+      <div class="wrap intro__grid">
+        <div class="rv">
+          <p class="eyebrow">The idea</p>
+          <h2>The best restaurant in town is <em>your dining room.</em></h2>
+          <p>Some of my favorite nights have been around a table at home, with the candles burning low, a second bottle open and no one checking the time. Christa's Table brings that kind of night to you, minus the shopping, the cooking and the sink full of dishes.</p>
+          <p>Every menu is written for your evening, built around the season, what's good at the market that week and the people you're feeding. I arrive with everything I need, from knives and pans to serving pieces. When the last plate is cleared, the kitchen looks like I was never there.</p>
+          <p class="intro__sig">— Christa</p>
+        </div>
+        <figure class="intro__img rv">
+          <img src="assets/chef-plating.jpg" alt="Christa plating braised short rib over creamy polenta" width="1800" height="1350" loading="lazy">
+          <figcaption class="intro__tag"><b>Cooked on-site</b><span>Nothing reheated. Everything finished in your kitchen, served hot.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Promise -->
+    <section class="promise" aria-label="What every booking includes">
+      <div class="wrap promise__row">
+        <div class="promise__i"><b>A custom menu</b><span>Written for your guests, your tastes and the season.</span></div>
+        <div class="promise__i"><b>Market shopping</b><span>Local farms, fishmongers and specialty shops. Groceries included.</span></div>
+        <div class="promise__i"><b>Brings the kitchen</b><span>My own knives, cookware and tools come with me.</span></div>
+        <div class="promise__i"><b>Spotless cleanup</b><span>Your kitchen is left cleaner than I found it.</span></div>
+      </div>
+    </section>
+
+    <!-- Experiences -->
+    <section class="on-ink" id="experiences">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <div>
+            <p class="eyebrow">Experiences</p>
+            <h2>Three ways to <em>gather.</em></h2>
+          </div>
+          <p>Each one starts with a short call about your night and ends with a menu that feels like it was made for you, because it was.</p>
+        </div>
+        <div class="exp__grid">
+          <article class="exp rv">
+            <span class="exp__n">i.</span>
+            <h3>Table for Two</h3>
+            <p class="exp__who">Date nights · Anniversaries · Proposals</p>
+            <p class="d">An intimate, unhurried evening at home. I cook and serve each course, then quietly slip out so the night stays yours.</p>
+            <ul>
+              <li>Three-course seasonal tasting menu</li>
+              <li>Groceries, cooking and plated service</li>
+              <li>Candlelit table setting</li>
+              <li>Full kitchen cleanup</li>
+            </ul>
+            <div class="exp__price"><b><small>from</small>$425</b><span>for two,<br>all-inclusive</span></div>
+          </article>
+          <article class="exp exp--feat rv">
+            <span class="exp__badge">Most booked</span>
+            <span class="exp__n">ii.</span>
+            <h3>The Dinner Party</h3>
+            <p class="exp__who">6 – 12 guests · Birthdays · Hosting friends</p>
+            <p class="d">The classic. A plated, multi-course dinner for the people you love, so you can actually sit down and enjoy your own party.</p>
+            <ul>
+              <li>Four courses with a welcome bite</li>
+              <li>Menu consult and tasting notes</li>
+              <li>Groceries, cooking and plated service</li>
+              <li>Full kitchen cleanup</li>
+            </ul>
+            <div class="exp__price"><b><small>from</small>$135</b><span>per guest,<br>groceries included</span></div>
+          </article>
+          <article class="exp rv">
+            <span class="exp__n">iii.</span>
+            <h3>Celebrations</h3>
+            <p class="exp__who">Up to 30 guests · Showers · Holidays · Showings</p>
+            <p class="d">Family-style feasts, grazing tables and passed hors d'oeuvres for bigger moments, from bridal showers to holiday open houses.</p>
+            <ul>
+              <li>Family-style, buffet or cocktail format</li>
+              <li>Serving assistant included at 16+ guests</li>
+              <li>Styled serving pieces and display</li>
+              <li>Full kitchen cleanup</li>
+            </ul>
+            <div class="exp__price"><b>Custom</b><span>quote after<br>a quick call</span></div>
+          </article>
+        </div>
+        <p class="exp__note rv">Prices are starting points and include menu planning, groceries, cooking, service and cleanup. Premium ingredients such as caviar, wagyu or lobster are quoted separately. Gratuity is never expected but always appreciated.</p>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="proc">
+      <div class="wrap proc__grid">
+        <figure class="proc__img rv">
+          <img src="assets/chef-market.jpg" alt="Farmers market haul of heirloom carrots, wild mushrooms, local oysters, cheese and bread" width="1800" height="1350" loading="lazy">
+          <figcaption>Shopped the morning of, from local farms and markets whenever possible.</figcaption>
+        </figure>
+        <div class="rv">
+          <p class="eyebrow">How it works</p>
+          <h2>From first message to <em>last bite.</em></h2>
+          <ol class="steps">
+            <li class="step"><div><h3>Tell me about your night</h3><p>Send a quick inquiry with your date, headcount and town. I'll get back to you within 48 hours.</p></div></li>
+            <li class="step"><div><h3>We design the menu</h3><p>A short call about tastes, allergies and the mood you want. You'll get a custom menu to tweak until it's exactly right.</p></div></li>
+            <li class="step"><div><h3>Hold your date</h3><p>A 50% deposit locks in your evening. The balance is due the day of your event.</p></div></li>
+            <li class="step"><div><h3>I shop, cook &amp; serve</h3><p>I arrive about three hours before dinner with groceries and my own equipment, then cook and serve each course in your kitchen.</p></div></li>
+            <li class="step"><div><h3>You wake up to a clean kitchen</h3><p>Dishes done, counters wiped, leftovers wrapped and labeled. No trace but the memory.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menus -->
+    <section class="menus" id="menus">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <div>
+            <p class="eyebrow">Sample menus</p>
+            <h2>A taste of <em>what's possible.</em></h2>
+          </div>
+          <p>Every menu is custom. These are a few I love cooking, to get you dreaming.</p>
+        </div>
+        <div class="menu__grid">
+          <article class="menu rv">
+            <p class="menu__season">Autumn</p>
+            <h3>Harvest in New England</h3>
+            <dl>
+              <div><dt>To start</dt><dd>Whipped ricotta, roasted grapes, local honey &amp; grilled sourdough</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>First</dt><dd>Roasted butternut squash soup, brown butter &amp; sage</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Main</dt><dd>Red wine braised short rib, creamy polenta, gremolata</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Sweet</dt><dd>Apple cider cake with salted caramel &amp; crème fraîche</dd></div>
+            </dl>
+          </article>
+          <article class="menu rv">
+            <p class="menu__season">Summer</p>
+            <h3>Coastal Supper</h3>
+            <dl>
+              <div><dt>To start</dt><dd>Local oysters, mignonette &amp; lemon</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>First</dt><dd>Heirloom tomato salad, burrata, basil oil &amp; flaky salt</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Main</dt><dd>Seared scallops, sweet corn purée, brown butter &amp; chive</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Sweet</dt><dd>Blueberry galette with vanilla bean mascarpone</dd></div>
+            </dl>
+          </article>
+          <article class="menu rv">
+            <p class="menu__season">Winter</p>
+            <h3>Fireside Italian</h3>
+            <dl>
+              <div><dt>To start</dt><dd>Marinated olives, prosciutto &amp; aged parmigiano</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>First</dt><dd>Hand-rolled tagliatelle, wild mushrooms, shaved black truffle</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Main</dt><dd>Herb-crusted rack of lamb, crispy potatoes, salsa verde</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Sweet</dt><dd>Dark chocolate olive oil torte, whipped cream</dd></div>
+            </dl>
+          </article>
+        </div>
+        <p class="menus__note rv">Vegetarian, gluten-free and dairy-free menus are always welcome. Just tell me when you inquire.</p>
+      </div>
+    </section>
+
+    <!-- Included / add-ons -->
+    <section class="inc">
+      <div class="wrap inc__grid">
+        <div class="rv">
+          <p class="eyebrow">Always included</p>
+          <h2>Nothing to buy, <em>nothing to wash.</em></h2>
+          <ul class="inc__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>Menu design &amp; consultation</b><span>A custom menu with revisions until it feels right.</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>All grocery shopping</b><span>Sourced locally when possible, delivered by me the day of.</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>My own cookware &amp; tools</b><span>Knives, pans, boards and prep gear all travel with me. Your cabinets stay untouched.</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>Cooking &amp; plated service</b><span>Every course cooked fresh in your kitchen and served at the table.</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>Full kitchen cleanup</b><span>Dishes, counters, stovetop. Leftovers wrapped and labeled.</span></div></li>
+          </ul>
+        </div>
+        <div class="rv">
+          <div class="addons">
+            <div class="addons__h"><h3>Make it extra</h3><span>Add-ons</span></div>
+            <div class="addon"><div><b>The No-Dish Dinner</b><span>I bring handmade plates, glassware, flatware and linens, then pack them up dirty and take them home.</span></div><i>$15 / guest</i></div>
+            <div class="addon"><div><b>Tablescape &amp; florals</b><span>Seasonal centerpiece, taper candles and styled place settings.</span></div><i>from $175</i></div>
+            <div class="addon"><div><b>Cocktail hour</b><span>Three passed hors d'oeuvres before guests sit down.</span></div><i>$22 / guest</i></div>
+            <div class="addon"><div><b>Wine pairing guide</b><span>A curated bottle list matched to each course, ready for you to pick up.</span></div><i>$75</i></div>
+            <div class="addon"><div><b>Serving assistant</b><span>An extra pair of hands for drinks, clearing and pacing.</span></div><i>$45 / hr</i></div>
+            <div class="addon"><div><b>Next-morning brunch box</b><span>Quiche, fruit, pastries and coffee cake, left in your fridge for the morning after.</span></div><i>from $95</i></div>
+            <div class="addon"><div><b>Cook-along lesson</b><span>Learn one dish hands-on while I cook. Great for date nights.</span></div><i>$85</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery band -->
+    <div class="band" aria-hidden="true">
+      <img src="assets/chef-table.jpg" alt="" width="1350" height="1800" loading="lazy" style="object-position:center 70%">
+      <img src="assets/chef-kit.jpg" alt="" width="1800" height="1350" loading="lazy">
+      <img src="assets/chef-plating.jpg" alt="" width="1800" height="1350" loading="lazy" style="object-position:60% center">
+    </div>
+
+    <!-- Service area -->
+    <section class="on-ink area" id="area">
+      <div class="wrap area__grid">
+        <div class="rv">
+          <p class="eyebrow">Service area</p>
+          <h2>Wherever your <em>table</em> is.</h2>
+          <p>I'm based in North Attleborough, right between Providence and Boston, and travel throughout southern New England. Travel is included across most of the region. Cape Cod has a small flat travel fee.</p>
+        </div>
+        <div class="regions rv">
+          <div class="region"><b>Greater Providence</b><span>Providence, East Side, Barrington, Cranston, Warwick, East Greenwich, Lincoln &amp; Smithfield</span><em>Travel included</em></div>
+          <div class="region"><b>Greater Boston</b><span>Boston, Brookline, Newton, Wellesley, Needham, Dedham, Dover &amp; the MetroWest</span><em>Travel included</em></div>
+          <div class="region"><b>South Shore &amp; Attleboro</b><span>Hingham, Cohasset, Duxbury, Plymouth, Foxborough, Mansfield, Norfolk &amp; the Attleboros</span><em>Travel included</em></div>
+          <div class="region"><b>Cape Cod</b><span>Falmouth, Sandwich, Barnstable, Osterville, Chatham, Orleans &amp; out to Wellfleet</span><em>+$95 travel</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="wrap faq__grid">
+        <div class="rv">
+          <p class="eyebrow">Good to know</p>
+          <h2>Questions, <em>answered.</em></h2>
+        </div>
+        <div class="rv">
+          <details open><summary>What do I need to have in my kitchen?</summary><p>Just a working stove, oven, sink and a little fridge space. I bring my own knives, pans, boards, tools and prep containers. If you'd like me to bring plates and glassware too, add the No-Dish Dinner.</p></details>
+          <details><summary>How far in advance should I book?</summary><p>Two to three weeks is ideal. Weekends between November and January, and summer weekends on the Cape, fill up fast, so reach out early for those. Last-minute dates sometimes open up, so it never hurts to ask.</p></details>
+          <details><summary>Can you handle allergies and dietary needs?</summary><p>Absolutely. Gluten-free, dairy-free, vegetarian, pescatarian, kid-friendly and specific allergies can all be planned into the menu from the start. Please share every allergy when you inquire so I can plan shopping and prep around it.</p></details>
+          <details><summary>Is there a minimum?</summary><p>Table for Two is designed for two guests. Dinner Parties start at six guests, and Celebrations are quoted for groups of about 13 to 30.</p></details>
+          <details><summary>Do you provide alcohol?</summary><p>I don't sell or serve alcohol. I'm happy to put together a wine pairing guide so you can pick up the right bottles ahead of time, and I'll pour and pace the wine with each course.</p></details>
+          <details><summary>How do payment and cancellations work?</summary><p>A 50% deposit holds your date, and the balance is due the day of the event. Cancel more than 14 days out and your deposit can move to a new date within six months. Inside 14 days, the deposit covers groceries and prep already underway.</p></details>
+          <details><summary>Can I give a dinner as a gift?</summary><p>Yes. Gift dinners make an unforgettable present for anniversaries, new parents and retirements. Note "gift" in your inquiry and I'll send a printed card to give.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inquiry -->
+    <section class="on-ink inq" id="inquire">
+      <div class="wrap inq__grid">
+        <div class="inq__aside rv">
+          <p class="eyebrow">Inquire</p>
+          <h2>Let's plan <em>your night.</em></h2>
+          <p>Tell me a little about what you're imagining. There's no commitment. I'll get back to you within 48 hours with availability and a few menu ideas.</p>
+          <p>Dates are booked first come, first served, so if you have a special night in mind, send it my way early.</p>
+          <div class="inq__contact">Prefer email? <a href="mailto:wagnerchristaa@gmail.com?subject=Christa%27s%20Table%20inquiry">wagnerchristaa@gmail.com</a><br>Follow along on <a href="https://www.instagram.com/christaawagner/" target="_blank" rel="noopener noreferrer">Instagram</a> &amp; <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+        </div>
+        <form id="inqForm" class="rv" novalidate>
+          <div class="f"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required placeholder="Your name"></div>
+          <div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@email.com"></div>
+          <div class="f"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="Optional"></div>
+          <div class="f"><label for="f-type">Experience</label>
+            <select id="f-type" name="experience" required>
+              <option value="" disabled selected>Choose one</option>
+              <option>Table for Two</option>
+              <option>The Dinner Party (6–12)</option>
+              <option>Celebration (13–30)</option>
+              <option>Gift dinner</option>
+              <option>Not sure yet</option>
+            </select></div>
+          <div class="f"><label for="f-date">Date</label><input id="f-date" name="event_date" type="date"></div>
+          <div class="f"><label for="f-guests">Guests</label><input id="f-guests" name="guests" type="number" min="1" max="60" inputmode="numeric" placeholder="e.g. 8"></div>
+          <div class="f f--full"><label for="f-town">Town / city</label><input id="f-town" name="town" placeholder="e.g. Barrington, RI or Wellesley, MA" required></div>
+          <fieldset class="f">
+            <legend>Interested in add-ons?</legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="addons" value="No-Dish Dinner"><span>No-Dish Dinner</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Tablescape & florals"><span>Tablescape &amp; florals</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Cocktail hour"><span>Cocktail hour</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Wine pairing guide"><span>Wine pairing</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Serving assistant"><span>Serving assistant</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Brunch box"><span>Brunch box</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Cook-along lesson"><span>Cook-along</span></label>
+            </div>
+          </fieldset>
+          <div class="f f--full"><label for="f-diet">Allergies or dietary needs</label><input id="f-diet" name="dietary" placeholder="e.g. one gluten-free, no shellfish"></div>
+          <div class="f f--full"><label for="f-msg">Tell me about the occasion</label><textarea id="f-msg" name="message" placeholder="What are we celebrating? Any favorite foods or a vibe you're going for?"></textarea></div>
+          <input class="honey" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="status" id="inqStatus" role="status" aria-live="polite"></div>
+          <div class="form__foot">
+            <button class="btn btn--terra" type="submit" id="inqBtn">Send inquiry</button>
+            <small>Replies within 48 hours. No commitment.</small>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap ftr__in">
+      <span>© <span id="yr">2026</span> Christa's Table by Christa Wagner · Serving RI, Eastern MA &amp; Cape Cod</span>
+      <div class="ftr__links">
+        <a href="index.html">ChristaWagner.com</a>
+        <a href="index.html#shop">Shop</a>
+        <a href="https://www.instagram.com/christaawagner/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      document.getElementById('yr').textContent = new Date().getFullYear();
+      // Header solid on scroll
+      var hdr = document.getElementById('hdr');
+      function onScroll(){ hdr.classList.toggle('is-solid', window.scrollY > 40); }
+      onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+      // Reveal
+      var els = document.querySelectorAll('.rv');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); }, {rootMargin:'0px 0px -8% 0px'});
+        els.forEach(function(el){ io.observe(el); });
+      } else { els.forEach(function(el){ el.classList.add('in'); }); }
+      // Min date = today
+      var d = document.getElementById('f-date');
+      if (d) { var t = new Date(); t.setMinutes(t.getMinutes() - t.getTimezoneOffset()); d.min = t.toISOString().slice(0,10); }
+
+      // Inquiry form -> FormSubmit (emails Mason, CC Christa)
+      var form = document.getElementById('inqForm');
+      var status = document.getElementById('inqStatus');
+      var btn = document.getElementById('inqBtn');
+      var ENDPOINT = 'https://formsubmit.co/ajax/2c08c91cd492501b8392227b7d49ce26';
+      function show(kind, msg){ status.className = 'status ' + kind; status.textContent = msg; }
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        if (form._gotcha.value) { show('ok', "Thank you, your inquiry is on its way."); return; }
+        var req = ['name','email','experience','town'];
+        for (var i=0;i<req.length;i++){
+          var f = form.elements[req[i]];
+          if (!f.value || (f.type==='email' && !/^\S+@\S+\.\S+$/.test(f.value))) {
+            show('err', 'Please add your ' + (req[i]==='town' ? 'town' : req[i]) + ' so I can get back to you.');
+            f.focus(); return;
+          }
+        }
+        var fd = new FormData(form), payload = {};
+        fd.forEach(function(v,k){
+          if (k.charAt(0)==='_') return;
+          if (k==='addons') { payload.addons = payload.addons ? payload.addons + ', ' + v : v; }
+          else if (v) payload[k] = v;
+        });
+        payload._subject = "Christa's Table inquiry: " + (payload.experience || '') + ' · ' + (payload.name || '');
+        payload._template = 'table';
+        payload._captcha = 'false';
+        payload._cc = 'wagnerchristaa@gmail.com';
+        payload._replyto = payload.email;
+        btn.disabled = true; btn.textContent = 'Sending…';
+        fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(payload)})
+          .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+          .then(function(){
+            show('ok', "Thank you, " + payload.name.split(' ')[0] + "! Your inquiry is on its way. I'll be in touch within 48 hours.");
+            form.reset();
+            if (window.gtag) gtag('event', 'generate_lead', {form: 'private_chef_inquiry'});
+          })
+          .catch(function(){ show('err', 'Something went wrong sending your inquiry. Please email wagnerchristaa@gmail.com directly.'); })
+          .finally(function(){ btn.disabled = false; btn.textContent = 'Send inquiry'; });
+      });
+    })();
+  </script>
+</body>
+</html>
