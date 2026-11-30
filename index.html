@@ -11,1644 +11,652 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Christa Wagner — Good Food, Old Houses & Everything In Between</title>
-  <meta name="description" content="Home cook, renovation enthusiast, and golden retriever mom based in Massachusetts. Recipes, renovation updates, and all the things that make life feel good.">
-  <meta property="og:title" content="Christa Wagner — Lifestyle">
-  <meta property="og:description" content="Good food, old houses, and everything in between. Recipes, renovation updates, and cozy New England living.">
+  <title>Christa's Table — In-Home Private Chef · Providence, Boston &amp; Cape Cod</title>
+  <meta name="description" content="Christa's Table is an in-home private chef experience across Greater Providence, Greater Boston, the South Shore and Cape Cod. Custom menus, grocery shopping, cooking, serving and a spotless kitchen — you just host.">
+  <meta property="og:title" content="Christa's Table — In-Home Private Chef">
+  <meta property="og:description" content="Dinner parties, date nights and celebrations, cooked in your home. Custom menus, shopping, service and cleanup included.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://christawagner.com/">
+  <meta property="og:image" content="https://christawagner.com/assets/chef-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://christawagner.com/">
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-  <link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=zodiak@300,400,500,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
   <style>
-    /* ===== DESIGN TOKENS ===== */
-    :root {
-      /* Type Scale */
-      --text-xs:   clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
-      --text-sm:   clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
-      --text-base: clamp(1rem,     0.95rem + 0.25vw, 1.125rem);
-      --text-lg:   clamp(1.125rem, 1rem    + 0.75vw, 1.5rem);
-      --text-xl:   clamp(1.5rem,   1.2rem  + 1.25vw, 2.25rem);
-      --text-2xl:  clamp(2rem,     1.2rem  + 2.5vw,  3.5rem);
-      --text-3xl:  clamp(2.5rem,   1rem    + 4vw,    5rem);
-
-      /* Spacing */
-      --space-1:  0.25rem;
-      --space-2:  0.5rem;
-      --space-3:  0.75rem;
-      --space-4:  1rem;
-      --space-5:  1.25rem;
-      --space-6:  1.5rem;
-      --space-8:  2rem;
-      --space-10: 2.5rem;
-      --space-12: 3rem;
-      --space-16: 4rem;
-      --space-20: 5rem;
-      --space-24: 6rem;
-      --space-32: 8rem;
-
-      /* Fonts */
-      --font-display: 'Zodiak', 'Georgia', serif;
-      --font-body: 'Satoshi', 'Helvetica Neue', sans-serif;
-
-      /* Brand Colors — warm editorial palette */
-      --color-bg:           #FAF7F2;
-      --color-surface:      #F5F1EA;
-      --color-surface-2:    #EDE8DF;
-      --color-text:         #2C2926;
-      --color-text-muted:   #6B6560;
-      --color-text-faint:   #A39E97;
-      --color-accent:       #C4785B;
-      --color-accent-hover: #B06848;
-      --color-accent-light: rgba(196, 120, 91, 0.10);
-      --color-sage:         #8B9E7E;
-      --color-sage-light:   rgba(139, 158, 126, 0.10);
-      --color-border:       #E8E3DB;
-      --color-border-dark:  #D8D2C8;
-
-      /* Radius */
-      --radius-sm: 0.375rem;
-      --radius-md: 0.5rem;
-      --radius-lg: 0.75rem;
-      --radius-xl: 1rem;
-
-      /* Transitions */
-      --transition-interactive: 180ms cubic-bezier(0.16, 1, 0.3, 1);
-      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-
-      /* Shadows */
-      --shadow-sm: 0 1px 3px rgba(44, 41, 38, 0.05);
-      --shadow-md: 0 4px 16px rgba(44, 41, 38, 0.08);
-      --shadow-lg: 0 12px 32px rgba(44, 41, 38, 0.10);
-
-      /* Content widths */
-      --content-narrow: 640px;
-      --content-default: 960px;
-      --content-wide: 1200px;
-    }
-
-    /* ===== BASE RESET ===== */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html {
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      text-rendering: optimizeLegibility;
-      scroll-behavior: smooth;
-      scroll-padding-top: 5rem;
-    }
-
-    body {
-      min-height: 100dvh;
-      line-height: 1.6;
-      font-family: var(--font-body);
-      font-size: var(--text-base);
-      color: var(--color-text);
-      background-color: var(--color-bg);
-    }
-
-    img, picture, video, canvas, svg { display: block; max-width: 100%; height: auto; }
-    input, button, textarea, select { font: inherit; color: inherit; }
-    h1, h2, h3, h4 { text-wrap: balance; line-height: 1.15; font-family: var(--font-display); }
-    p, li, figcaption { text-wrap: pretty; max-width: 72ch; }
-    button { cursor: pointer; background: none; border: none; }
-    ul { list-style: none; }
-
-    a, button, [role="button"], input, textarea, select {
-      transition: color var(--transition-interactive),
-                  background var(--transition-interactive),
-                  border-color var(--transition-interactive),
-                  box-shadow var(--transition-interactive),
-                  transform var(--transition-interactive);
-    }
-
-    ::selection {
-      background: rgba(196, 120, 91, 0.20);
-      color: var(--color-text);
-    }
-
-    :focus-visible {
-      outline: 2px solid var(--color-accent);
-      outline-offset: 3px;
-      border-radius: var(--radius-sm);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-      }
-    }
-
-    .sr-only {
-      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0;
-    }
-
-    /* ===== HEADER ===== */
-    .header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      padding: var(--space-4) var(--space-6);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: rgba(250, 247, 242, 0.85);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid transparent;
-      transition: border-color 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .header--scrolled {
-      border-bottom-color: var(--color-border);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .header__logo {
-      font-family: var(--font-display);
-      font-size: var(--text-lg);
-      font-weight: 500;
-      color: var(--color-text);
-      text-decoration: none;
-      letter-spacing: -0.01em;
-    }
-
-    .header__nav {
-      display: flex;
-      align-items: center;
-      gap: var(--space-8);
-    }
-
-    .header__nav-links {
-      display: flex;
-      gap: var(--space-6);
-    }
-
-    .header__nav-links a {
-      font-size: var(--text-sm);
-      color: var(--color-text-muted);
-      text-decoration: none;
-      font-weight: 500;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-      position: relative;
-    }
-
-    .header__nav-links a::after {
-      content: '';
-      position: absolute;
-      bottom: -2px;
-      left: 0;
-      width: 0;
-      height: 1px;
-      background: var(--color-accent);
-      transition: width 0.3s var(--ease-out);
-    }
-
-    .header__nav-links a:hover {
-      color: var(--color-text);
-    }
-
-    .header__nav-links a:hover::after {
-      width: 100%;
-    }
-
-    .header__tiktok {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-2);
-      font-size: var(--text-sm);
-      font-weight: 500;
-      color: var(--color-accent);
-      text-decoration: none;
-      padding: var(--space-2) var(--space-4);
-      border: 1px solid var(--color-accent);
-      border-radius: var(--radius-xl);
-    }
-
-    .header__tiktok:hover {
-      background: var(--color-accent);
-      color: #fff;
-    }
-
-    .header__tiktok svg {
-      width: 16px;
-      height: 16px;
-      display: inline-block;
-    }
-
-    /* Hamburger */
-    .hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      width: 28px;
-      padding: var(--space-2);
-      cursor: pointer;
-    }
-
-    .hamburger span {
-      display: block;
-      width: 100%;
-      height: 2px;
-      background: var(--color-text);
-      border-radius: 2px;
-      transition: transform 0.3s var(--ease-out), opacity 0.3s var(--ease-out);
-    }
-
-    .hamburger.active span:nth-child(1) {
-      transform: translateY(7px) rotate(45deg);
-    }
-    .hamburger.active span:nth-child(2) {
-      opacity: 0;
-    }
-    .hamburger.active span:nth-child(3) {
-      transform: translateY(-7px) rotate(-45deg);
-    }
-
-    /* Mobile nav overlay */
-    .mobile-nav {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 99;
-      background: rgba(250, 247, 242, 0.97);
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: var(--space-8);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.3s var(--ease-out);
-    }
-
-    .mobile-nav.active {
-      opacity: 1;
-      pointer-events: all;
-    }
-
-    .mobile-nav a {
-      font-family: var(--font-display);
-      font-size: var(--text-xl);
-      color: var(--color-text);
-      text-decoration: none;
-      font-weight: 500;
-      transition: color var(--transition-interactive);
-    }
-
-    .mobile-nav a:hover {
-      color: var(--color-accent);
-    }
-
-    @media (max-width: 768px) {
-      .header__nav-links,
-      .header__tiktok {
-        display: none;
-      }
-      .hamburger {
-        display: flex;
-      }
-      .mobile-nav {
-        display: flex;
-      }
-    }
-
-    /* ===== HERO ===== */
-    .hero {
-      position: relative;
-      min-height: 78vh;
-      display: flex;
-      align-items: flex-end;
-      padding: var(--space-12) var(--space-6);
-      overflow: hidden;
-    }
-
-    .hero__bg {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
-    }
-
-    .hero__bg img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 40%;
-    }
-
-    .hero__overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        to top,
-        rgba(44, 41, 38, 0.72) 0%,
-        rgba(44, 41, 38, 0.35) 40%,
-        rgba(44, 41, 38, 0.10) 100%
-      );
-    }
-
-    .hero__content {
-      position: relative;
-      z-index: 1;
-      max-width: var(--content-default);
-      margin: 0 auto;
-      width: 100%;
-      padding-bottom: var(--space-8);
-    }
-
-    .hero__label {
-      font-size: var(--text-xs);
-      font-weight: 500;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.75);
-      margin-bottom: var(--space-4);
-    }
-
-    .hero__title {
-      font-family: var(--font-display);
-      font-size: var(--text-3xl);
-      font-weight: 400;
-      color: #fff;
-      line-height: 1.05;
-      margin-bottom: var(--space-5);
-      max-width: 14ch;
-      letter-spacing: -0.01em;
-    }
-    .hero__title em {
-      font-style: italic;
-      color: #E8C9B8;
-      font-weight: 400;
-    }
-
-    .hero__subtitle {
-      font-size: var(--text-base);
-      color: rgba(255, 255, 255, 0.85);
-      line-height: 1.7;
-      max-width: 48ch;
-      margin-bottom: var(--space-8);
-    }
-
-    .hero__cta {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-2);
-      background: var(--color-accent);
-      color: #fff;
-      font-size: var(--text-sm);
-      font-weight: 600;
-      letter-spacing: 0.03em;
-      padding: var(--space-3) var(--space-6);
-      border-radius: var(--radius-xl);
-      text-decoration: none;
-      border: none;
-    }
-
-    .hero__cta:hover {
-      background: var(--color-accent-hover);
-      transform: translateY(-1px);
-      box-shadow: 0 6px 20px rgba(196, 120, 91, 0.3);
-    }
-
-    .hero__cta:active {
-      transform: translateY(0);
-    }
-
-    .hero__cta svg {
-      width: 16px;
-      height: 16px;
-    }
-
-    /* ===== SECTION UTILS ===== */
-    .section {
-      padding: clamp(var(--space-12), 8vw, var(--space-24)) var(--space-6);
-    }
-
-    .section__container {
-      max-width: var(--content-wide);
-      margin: 0 auto;
-    }
-
-    .section__container--narrow {
-      max-width: var(--content-default);
-      margin: 0 auto;
-    }
-
-    .section__label {
-      font-size: var(--text-xs);
-      font-weight: 600;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--color-accent);
-      margin-bottom: var(--space-3);
-    }
-
-    .section__title {
-      font-family: var(--font-display);
-      font-size: var(--text-xl);
-      font-weight: 500;
-      color: var(--color-text);
-      margin-bottom: var(--space-4);
-    }
-
-    .section__subtitle {
-      font-size: var(--text-base);
-      color: var(--color-text-muted);
-      max-width: 52ch;
-      line-height: 1.7;
-    }
-
-    .section__header {
-      margin-bottom: clamp(var(--space-8), 4vw, var(--space-12));
-    }
-
-    /* ===== CONTENT PILLARS ===== */
-    .pillars {
-      background: var(--color-bg);
-    }
-
-    .pillars__grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: var(--space-6);
-    }
-
-    @media (max-width: 768px) {
-      .pillars__grid {
-        grid-template-columns: 1fr;
-        gap: var(--space-4);
-      }
-    }
-
-    .pillar-card {
-      background: var(--color-surface);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg);
-      padding: var(--space-8) var(--space-6);
-      text-decoration: none;
-      color: inherit;
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-4);
-    }
-
-    .pillar-card:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--color-border-dark);
-    }
-
-    .pillar-card:active {
-      transform: translateY(0);
-    }
-
-    .pillar-card__icon {
-      width: 40px;
-      height: 40px;
-      color: var(--color-accent);
-    }
-
-    .pillar-card__title {
-      font-family: var(--font-display);
-      font-size: var(--text-lg);
-      font-weight: 500;
-    }
-
-    .pillar-card__desc {
-      font-size: var(--text-sm);
-      color: var(--color-text-muted);
-      line-height: 1.7;
-    }
-
-    .pillar-card__link {
-      font-size: var(--text-xs);
-      font-weight: 600;
-      color: var(--color-accent);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-1);
-      margin-top: auto;
-    }
-
-    .pillar-card__link svg {
-      width: 14px;
-      height: 14px;
-      transition: transform var(--transition-interactive);
-    }
-
-    .pillar-card:hover .pillar-card__link svg {
-      transform: translateX(3px);
-    }
-
-    /* ===== FEATURED / LATEST ===== */
-    .featured {
-      background: var(--color-surface);
-    }
-
-    .featured__grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      grid-template-rows: auto auto;
-      gap: var(--space-6);
-    }
-
-    .featured__grid .feature-card:first-child {
-      grid-row: 1 / 3;
-    }
-
-    @media (max-width: 768px) {
-      .featured__grid {
-        grid-template-columns: 1fr;
-      }
-      .featured__grid .feature-card:first-child {
-        grid-row: auto;
-      }
-    }
-
-    .feature-card {
-      background: var(--color-bg);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .feature-card:hover {
-      box-shadow: var(--shadow-md);
-      transform: translateY(-2px);
-    }
-
-    .feature-card:active {
-      transform: translateY(0);
-    }
-
-    .feature-card__image {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      background: var(--color-surface-2);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .featured__grid .feature-card:first-child .feature-card__image {
-      aspect-ratio: 4 / 3;
-    }
-
-    .feature-card__image-pattern {
-      width: 100%;
-      height: 100%;
-      position: absolute;
-      inset: 0;
-    }
-
-    .feature-card__body {
-      padding: var(--space-5) var(--space-6);
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-2);
-      flex: 1;
-    }
-
-    .feature-card__tag {
-      font-size: var(--text-xs);
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--color-accent);
-    }
-
-    .feature-card__tag--sage {
-      color: var(--color-sage);
-    }
-
-    .feature-card__title {
-      font-family: var(--font-display);
-      font-size: var(--text-lg);
-      font-weight: 500;
-      line-height: 1.25;
-    }
-
-    .feature-card__desc {
-      font-size: var(--text-sm);
-      color: var(--color-text-muted);
-      line-height: 1.65;
-    }
-
-    .feature-card__read {
-      font-size: var(--text-xs);
-      font-weight: 600;
-      color: var(--color-accent);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-1);
-      margin-top: auto;
-      padding-top: var(--space-2);
-    }
-
-    .feature-card__read svg {
-      width: 14px;
-      height: 14px;
-      transition: transform var(--transition-interactive);
-    }
-
-    .feature-card:hover .feature-card__read svg {
-      transform: translateX(3px);
-    }
-
-    /* ===== ABOUT ===== */
-    .about {
-      background: var(--color-bg);
-    }
-
-    .about__layout {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: clamp(var(--space-8), 5vw, var(--space-16));
-      align-items: start;
-    }
-
-    @media (max-width: 768px) {
-      .about__layout {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .about__headline {
-      font-family: var(--font-display);
-      font-size: var(--text-2xl);
-      font-weight: 400;
-      line-height: 1.1;
-      margin-bottom: var(--space-6);
-      color: var(--color-text);
-    }
-
-    .about__text {
-      font-size: var(--text-base);
-      color: var(--color-text-muted);
-      line-height: 1.8;
-      margin-bottom: var(--space-6);
-    }
-
-    .about__social-proof {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-3);
-      padding: var(--space-3) var(--space-5);
-      background: var(--color-surface);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-xl);
-    }
-
-    .about__social-proof svg {
-      width: 20px;
-      height: 20px;
-      color: var(--color-text);
-    }
-
-    .about__social-stat {
-      font-size: var(--text-sm);
-      font-weight: 500;
-      color: var(--color-text);
-    }
-
-    .about__social-stat span {
-      color: var(--color-text-muted);
-      font-weight: 400;
-    }
-
-    .about__right {
-      position: relative;
-    }
-
-    .about__quote-block {
-      background: var(--color-surface);
-      border-left: 3px solid var(--color-sage);
-      border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
-      padding: var(--space-8) var(--space-6);
-    }
-
-    .about__quote {
-      font-family: var(--font-display);
-      font-size: var(--text-lg);
-      font-weight: 400;
-      font-style: italic;
-      line-height: 1.5;
-      color: var(--color-text);
-    }
-
-    .about__values {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-3);
-      margin-top: var(--space-6);
-    }
-
-    .about__value-tag {
-      font-size: var(--text-xs);
-      font-weight: 500;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: var(--space-2) var(--space-4);
-      background: var(--color-accent-light);
-      color: var(--color-accent);
-      border-radius: var(--radius-xl);
-    }
-
-    .about__value-tag--sage {
-      background: var(--color-sage-light);
-      color: var(--color-sage);
-    }
-
-    /* ===== SHOP ===== */
-    .shop {
-      background: linear-gradient(180deg, var(--color-surface) 0%, var(--color-surface-2, #F3EEE6) 100%);
-      position: relative;
-      overflow: hidden;
-    }
-    .shop::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 50%;
-      transform: translateX(-50%);
-      width: 120px;
-      height: 2px;
-      background: var(--color-accent);
-      opacity: 0.35;
-    }
-
-    .shop__inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      text-align: center;
-    }
-    .shop__grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 24px;
-      margin-bottom: 40px;
-    }
-    .shop__card {
-      background: var(--color-bg);
-      border: 1px solid var(--color-border);
-      border-radius: 12px;
-      overflow: hidden;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-      text-decoration: none;
-      color: inherit;
-      display: block;
-    }
-    .shop__card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 32px rgba(0,0,0,0.08);
-    }
-    .shop__card-img {
-      aspect-ratio: 1;
-      overflow: hidden;
-    }
-    .shop__card-img img {
-      width: 100%; height: 100%;
-      object-fit: cover;
-      transition: transform 0.4s ease;
-    }
-    .shop__card:hover .shop__card-img img {
-      transform: scale(1.05);
-    }
-    .shop__card-info {
-      padding: 16px;
-      text-align: left;
-    }
-    .shop__card-name {
-      font-family: var(--font-display);
-      font-size: 1.0625rem;
-      font-weight: 500;
-      margin-bottom: 4px;
-      letter-spacing: -0.01em;
-    }
-    .shop__card-meta {
-      font-size: 0.75rem;
-      color: var(--color-text-muted);
-      line-height: 1.4;
-      margin-bottom: 10px;
-      letter-spacing: 0.01em;
-    }
-    .shop__card-price {
-      font-size: 0.875rem;
-      color: var(--color-accent);
-      font-weight: 600;
-    }
-    .shop__footnote {
-      font-size: 0.8125rem;
-      color: var(--color-text-muted);
-      letter-spacing: 0.02em;
-      margin-top: var(--space-4);
-    }
-    .shop__title-amp {
-      font-family: 'Zodiak', Georgia, serif;
-      font-style: italic;
-      font-weight: 400;
-      color: var(--color-accent);
-      padding: 0 0.06em;
-    }
-    .shop__cta-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--color-accent);
-      text-decoration: none;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-    .shop__cta-link:hover { opacity: 0.8; }
-    @media (max-width: 768px) {
-      .shop__grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    .shop__title {
-      font-family: var(--font-display);
-      font-size: var(--text-xl);
-      font-weight: 500;
-      margin-bottom: var(--space-4);
-    }
-
-    .shop__desc {
-      font-size: var(--text-base);
-      color: var(--color-text-muted);
-      line-height: 1.7;
-      margin: 0 auto var(--space-8);
-      max-width: 48ch;
-    }
-
-    .shop__form {
-      display: flex;
-      gap: var(--space-3);
-      max-width: 440px;
-      margin: 0 auto;
-    }
-
-    .shop__input {
-      flex: 1;
-      padding: var(--space-3) var(--space-4);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg);
-      background: var(--color-bg);
-      font-size: var(--text-sm);
-      outline: none;
-    }
-
-    .shop__input::placeholder {
-      color: var(--color-text-faint);
-    }
-
-    .shop__input:focus {
-      border-color: var(--color-accent);
-      box-shadow: 0 0 0 3px rgba(196, 120, 91, 0.1);
-    }
-
-    .shop__btn {
-      padding: var(--space-3) var(--space-6);
-      background: var(--color-accent);
-      color: #fff;
-      font-size: var(--text-sm);
-      font-weight: 600;
-      border: none;
-      border-radius: var(--radius-lg);
-      white-space: nowrap;
-      cursor: pointer;
-    }
-
-    .shop__btn:hover {
-      background: var(--color-accent-hover);
-      transform: translateY(-1px);
-    }
-
-    .shop__btn:active {
-      transform: translateY(0);
-    }
-
-    @media (max-width: 480px) {
-      .shop__form {
-        flex-direction: column;
-      }
-    }
-
-    /* ===== CONNECT ===== */
-    .connect {
-      background: var(--color-bg);
-    }
-
-    .connect__inner {
-      max-width: var(--content-narrow);
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    .connect__title {
-      font-family: var(--font-display);
-      font-size: var(--text-xl);
-      font-weight: 500;
-      margin-bottom: var(--space-3);
-    }
-
-    .connect__subtitle {
-      font-size: var(--text-base);
-      color: var(--color-text-muted);
-      margin-bottom: var(--space-8);
-    }
-
-    .connect__links {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: var(--space-4);
-    }
-
-    .connect__link {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-3);
-      font-size: var(--text-sm);
-      font-weight: 600;
-      text-decoration: none;
-      padding: var(--space-3) var(--space-8);
-      border-radius: var(--radius-xl);
-      min-width: 220px;
-      justify-content: center;
-    }
-
-    .connect__link svg {
-      width: 18px;
-      height: 18px;
-    }
-
-    .connect__link--primary {
-      background: var(--color-text);
-      color: var(--color-bg);
-    }
-
-    .connect__link--primary:hover {
-      background: #1a1816;
-      transform: translateY(-1px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .connect__link--secondary {
-      background: transparent;
-      color: var(--color-text);
-      border: 1px solid var(--color-border);
-    }
-
-    .connect__link--secondary:hover {
-      border-color: var(--color-border-dark);
-      background: var(--color-surface);
-    }
-
-    /* ===== FOOTER ===== */
-
-    /* ===== PRIVATE CHEF FEATURE ===== */
-    .chef-feature{background:#1D1F1A;color:#EFE8DC;padding:0;overflow:hidden}
-    .chef-feature__grid{display:grid;grid-template-columns:1.1fr 1fr;min-height:560px}
-    .chef-feature__img{position:relative;min-height:320px}
-    .chef-feature__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-    .chef-feature__body{padding:clamp(3rem,6vw,6rem) clamp(1.5rem,5vw,5rem);display:flex;flex-direction:column;justify-content:center}
-    .chef-feature__label{font-size:var(--text-xs);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#BC9A62}
-    .chef-feature__title{font-family:var(--font-display);font-weight:400;font-size:var(--text-2xl);line-height:1.08;letter-spacing:-.015em;margin:1rem 0 1.25rem}
-    .chef-feature__title em{font-style:italic;font-weight:300}
-    .chef-feature__text{color:#B5AE9F;max-width:44ch;line-height:1.65}
-    .chef-feature__list{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin:1.75rem 0 2.25rem;padding:0}
-    .chef-feature__list li{font-size:var(--text-xs);letter-spacing:.08em;border:1px solid rgba(239,232,220,.25);border-radius:999px;padding:.4rem .9rem;color:#EFE8DC}
-    .chef-feature__ctas{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
-    .chef-feature__btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.75rem;border-radius:999px;background:#B5694C;color:#fff;text-decoration:none;font-size:var(--text-sm);font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:background .2s}
-    .chef-feature__btn:hover{background:#9E5A3F}
-    .chef-feature__link{color:#EFE8DC;font-size:var(--text-sm);text-underline-offset:4px}
-    .chef-feature__area{margin-top:2rem;font-size:var(--text-xs);letter-spacing:.14em;text-transform:uppercase;color:#B5AE9F}
-    @media (max-width:860px){.chef-feature__grid{grid-template-columns:1fr}.chef-feature__img{min-height:300px}}
-
-    /* ===== SITE CTA STRIP (Creator Shop in a Box promo) ===== */
-    .site-cta {
-      background: var(--color-surface);
-      border-top: 1px solid var(--color-border);
-      padding: clamp(var(--space-8), 5vw, var(--space-12)) var(--space-6);
-    }
-    .site-cta__inner {
-      max-width: var(--content-wide);
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.2fr auto;
-      gap: var(--space-8);
-      align-items: center;
-    }
-    @media (max-width: 720px) {
-      .site-cta__inner { grid-template-columns: 1fr; gap: var(--space-5); text-align: center; }
-    }
-    .site-cta__label {
-      font-family: var(--font-display);
-      font-size: var(--text-lg);
-      font-weight: 500;
-      color: var(--color-text);
-      margin: 0 0 var(--space-2);
-      line-height: 1.2;
-    }
-    .site-cta__desc {
-      font-size: var(--text-sm);
-      color: var(--color-text-muted);
-      line-height: 1.6;
-      margin: 0;
-      max-width: 56ch;
-    }
-    .site-cta__links {
-      display: flex;
-      gap: var(--space-3);
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-    .site-cta__btn {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: flex-start;
-      padding: 12px 20px;
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg);
-      background: var(--color-bg);
-      text-decoration: none;
-      color: var(--color-text);
-      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-      min-width: 140px;
-    }
-    .site-cta__btn:hover {
-      border-color: var(--color-accent);
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(196,120,91,0.15);
-    }
-    .site-cta__btn span {
-      font-size: 11px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--color-text-muted);
-      margin-bottom: 2px;
-    }
-    .site-cta__btn strong {
-      font-family: var(--font-display);
-      font-size: 1.35rem;
-      color: var(--color-accent);
-      font-weight: 600;
-    }
-    .site-cta__btn--alt {
-      background: var(--color-accent);
-      border-color: var(--color-accent);
-    }
-    .site-cta__btn--alt span { color: rgba(255,255,255,0.75); }
-    .site-cta__btn--alt strong { color: #fff; }
-    .site-cta__btn--alt:hover { background: var(--color-accent-hover); }
-
-    .footer {
-      padding: var(--space-8) var(--space-6);
-      border-top: 1px solid var(--color-border);
-      background: var(--color-bg);
-    }
-
-    .footer__inner {
-      max-width: var(--content-wide);
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: var(--space-4);
-    }
-
-    .footer__left {
-      display: flex;
-      align-items: center;
-      gap: var(--space-6);
-    }
-
-    .footer__copyright {
-      font-size: var(--text-xs);
-      color: var(--color-text-muted);
-    }
-
-    .footer__credit {
-      font-size: var(--text-xs);
-      color: var(--color-text-faint);
-    }
-
-    .footer__credit a {
-      color: var(--color-text-faint);
-      text-decoration: none;
-      transition: color var(--transition-interactive);
-    }
-
-    .footer__credit a:hover {
-      color: var(--color-text-muted);
-    }
-
-    .footer__social a {
-      color: var(--color-text-muted);
-      text-decoration: none;
-      transition: color var(--transition-interactive);
-    }
-
-    .footer__social a:hover {
-      color: var(--color-accent);
-    }
-
-    .footer__social svg {
-      width: 20px;
-      height: 20px;
-    }
-
-    @media (max-width: 480px) {
-      .footer__inner {
-        flex-direction: column;
-        text-align: center;
-      }
-      .footer__left {
-        flex-direction: column;
-        gap: var(--space-2);
-      }
-    }
-
-    /* ===== DIVIDER ===== */
-    .divider {
-      max-width: var(--content-default);
-      margin: 0 auto;
-      padding: 0 var(--space-6);
-    }
-
-    .divider__line {
-      width: 48px;
-      height: 1px;
-      background: var(--color-border-dark);
-      margin: 0 auto;
-    }
-
-    /* ===== SCROLL REVEAL ===== */
-    .reveal {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
-    }
-
-    .reveal.revealed {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
-
-    /* ===== DECORATIVE SVG PATTERNS ===== */
-    .pattern-herbs {
-      background:
-        radial-gradient(circle at 25% 35%, rgba(139, 158, 126, 0.12) 0%, transparent 50%),
-        radial-gradient(circle at 70% 60%, rgba(196, 120, 91, 0.08) 0%, transparent 45%),
-        linear-gradient(135deg, var(--color-surface-2) 0%, var(--color-surface) 100%);
-    }
-
-    .pattern-warm {
-      background:
-        radial-gradient(circle at 30% 70%, rgba(196, 120, 91, 0.10) 0%, transparent 50%),
-        radial-gradient(circle at 75% 30%, rgba(139, 158, 126, 0.08) 0%, transparent 45%),
-        linear-gradient(160deg, var(--color-surface-2) 0%, var(--color-surface) 100%);
-    }
-
-    .pattern-sage {
-      background:
-        radial-gradient(circle at 50% 50%, rgba(139, 158, 126, 0.15) 0%, transparent 55%),
-        radial-gradient(circle at 20% 80%, rgba(196, 120, 91, 0.06) 0%, transparent 40%),
-        linear-gradient(170deg, var(--color-surface-2) 0%, var(--color-surface) 100%);
-    }
+    :root{
+      --text-xs:clamp(.75rem,.7rem + .25vw,.8125rem);
+      --text-sm:clamp(.875rem,.82rem + .3vw,.9375rem);
+      --text-base:clamp(1rem,.96rem + .2vw,1.0625rem);
+      --text-lg:clamp(1.125rem,1rem + .6vw,1.375rem);
+      --text-xl:clamp(1.5rem,1.15rem + 1.4vw,2.25rem);
+      --text-2xl:clamp(2rem,1.3rem + 2.8vw,3.5rem);
+      --text-hero:clamp(2.75rem,1.4rem + 5.2vw,6rem);
+      --font-display:'Zodiak',Georgia,serif;
+      --font-body:'Satoshi','Helvetica Neue',sans-serif;
+      --ink:#1D1F1A;          /* deep olive-black */
+      --ink-2:#262920;
+      --cream:#F7F2EA;
+      --cream-2:#EFE8DC;
+      --paper:#FBF8F3;
+      --text:#2C2926;
+      --muted:#6B6560;
+      --on-ink:#EFE8DC;
+      --on-ink-muted:#B5AE9F;
+      --terra:#B5694C;
+      --terra-hover:#9E5A3F;
+      --brass:#BC9A62;
+      --line:#E3DCCF;
+      --line-ink:rgba(239,232,220,.14);
+      --ease:cubic-bezier(.16,1,.3,1);
+      --wrap:1240px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+    body{overflow-x:clip;font-family:var(--font-body);font-size:var(--text-base);line-height:1.65;color:var(--text);background:var(--paper);-webkit-font-smoothing:antialiased}
+    img{display:block;max-width:100%;height:auto}
+    a{color:inherit}
+    button,input,select,textarea{font:inherit;color:inherit}
+    .wrap{max-width:var(--wrap);margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+    .eyebrow{font-size:var(--text-xs);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--terra)}
+    .hero .eyebrow{color:var(--brass)}
+    .on-ink .eyebrow{color:var(--brass)}
+    h1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+    h2{font-size:var(--text-2xl)}
+    h2 em,h1 em{font-style:italic;font-weight:300}
+    p{text-wrap:pretty;max-width:66ch}
+    .on-ink{background:var(--ink);color:var(--on-ink)}
+    .on-ink p{color:var(--on-ink-muted)}
+    section{padding:clamp(4.5rem,9vw,8.5rem) 0}
+
+    /* Buttons */
+    .btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.75rem;border-radius:999px;font-size:var(--text-sm);font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease)}
+    .btn:active{transform:translateY(1px)}
+    .btn--terra{background:var(--terra);color:#fff}
+    .btn--terra:hover{background:var(--terra-hover)}
+    .btn--ghost{border-color:rgba(239,232,220,.45);color:var(--on-ink)}
+    .btn--ghost:hover{background:rgba(239,232,220,.1)}
+    .btn svg{width:16px;height:16px}
+
+    /* Header */
+    .hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s var(--ease),box-shadow .3s var(--ease)}
+    .hdr__in{display:flex;align-items:center;justify-content:space-between;height:76px}
+    .hdr__logo{font-family:var(--font-display);font-size:1.35rem;text-decoration:none;color:var(--on-ink);letter-spacing:-.01em}
+    .hdr__logo span{font-style:italic;font-weight:300}
+    .hdr__nav{display:flex;align-items:center;gap:2rem}
+    .hdr__nav a.l{font-size:var(--text-xs);font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--on-ink-muted);transition:color .2s}
+    .hdr__nav a.l:hover{color:var(--on-ink)}
+    .hdr .btn{padding:.7rem 1.25rem;font-size:var(--text-xs)}
+    .hdr.is-solid{background:rgba(29,31,26,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line-ink)}
+    @media (max-width:860px){.hdr__nav a.l:not(.l--keep){display:none}.hdr__nav{gap:1.25rem}}
+
+    /* Hero */
+    .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:0 0 clamp(3rem,7vw,6rem);color:var(--on-ink);background:var(--ink);overflow:hidden}
+    .hero__img{position:absolute;inset:0}
+    .hero__img img{width:100%;height:100%;object-fit:cover;object-position:center 55%;transform:scale(1.04);animation:settle 2.4s var(--ease) forwards}
+    @keyframes settle{to{transform:scale(1)}}
+    .hero__img::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,21,17,.82) 0%,rgba(20,21,17,.55) 40%,rgba(20,21,17,.1) 75%),linear-gradient(180deg,rgba(20,21,17,.5) 0%,rgba(20,21,17,0) 25%,rgba(20,21,17,.35) 70%,rgba(20,21,17,.9) 100%)}
+    @media (max-width:700px){.hero__img img{object-position:70% center}.hero__img::after{background:linear-gradient(180deg,rgba(20,21,17,.55) 0%,rgba(20,21,17,.7) 40%,rgba(20,21,17,.85) 70%,rgba(20,21,17,.95) 100%)}}
+    .hero__c{position:relative;z-index:1;width:100%}
+    .hero h1{font-size:var(--text-hero);max-width:14ch;margin:1rem 0 1.5rem}
+    .hero p.lede{font-size:var(--text-lg);color:#EDE6D8;max-width:46ch;line-height:1.5}
+    .hero__ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.25rem}
+    .hero__meta{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line-ink);font-size:var(--text-xs);letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-muted)}
+    .hero__meta b{color:var(--on-ink);font-weight:500}
+
+    /* Intro */
+    .intro__grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:center}
+    .intro h2{margin:1rem 0 1.5rem}
+    .intro p+p{margin-top:1rem}
+    .intro p{color:var(--muted)}
+    .intro__sig{margin-top:2rem;font-family:var(--font-display);font-style:italic;font-weight:300;font-size:var(--text-xl);color:var(--text)}
+    .intro__img{position:relative}
+    .intro__img img{border-radius:2px;aspect-ratio:4/5;object-fit:cover;width:100%}
+    .intro__tag{position:absolute;left:-1.5rem;bottom:2rem;background:var(--paper);padding:1.1rem 1.4rem;box-shadow:0 18px 40px rgba(29,31,26,.14);max-width:16rem}
+    .intro__tag b{display:block;font-family:var(--font-display);font-weight:400;font-size:var(--text-lg)}
+    .intro__tag span{font-size:var(--text-xs);color:var(--muted);letter-spacing:.06em}
+    @media (max-width:860px){.intro__grid{grid-template-columns:1fr}.intro__tag{left:1rem}}
+
+    /* Brief bio */
+    .bio{padding:clamp(2.5rem,5vw,3.5rem) 0;border-bottom:1px solid var(--line)}
+    .bio__in{display:grid;grid-template-columns:12rem 1fr auto;gap:1.5rem 3rem;align-items:baseline}
+    .bio__text{font-family:var(--font-display);font-size:var(--text-lg);line-height:1.45;max-width:52ch;color:var(--text)}
+    .bio__link{font-size:var(--text-sm);font-weight:500;color:var(--terra);text-underline-offset:4px;white-space:nowrap}
+    @media (max-width:860px){.bio__in{grid-template-columns:1fr}}
+
+    /* Promise strip */
+    .promise{padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--cream)}
+    .promise__row{display:grid;grid-template-columns:repeat(4,1fr)}
+    .promise__i{padding:2.25rem 1.5rem;border-left:1px solid var(--line)}
+    .promise__i:first-child{border-left:0}
+    .promise__i b{display:block;font-family:var(--font-display);font-weight:400;font-size:var(--text-lg);margin-bottom:.35rem}
+    .promise__i span{font-size:var(--text-sm);color:var(--muted)}
+    @media (max-width:860px){.promise__row{grid-template-columns:1fr 1fr}.promise__i:nth-child(3){border-left:0}.promise__i:nth-child(n+3){border-top:1px solid var(--line)}}
+    @media (max-width:480px){.promise__row{grid-template-columns:1fr}.promise__i{border-left:0;border-top:1px solid var(--line)}.promise__i:first-child{border-top:0}}
+
+    /* Experiences */
+    .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(2.5rem,5vw,4rem)}
+    .sec-head h2{margin-top:.9rem;max-width:18ch}
+    .sec-head p{max-width:40ch}
+    .exp__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-ink);border:1px solid var(--line-ink)}
+    .exp{background:var(--ink);padding:clamp(1.75rem,3vw,2.5rem);display:flex;flex-direction:column;min-height:100%}
+    .exp--feat{background:var(--ink-2)}
+    .exp__n{font-family:var(--font-display);font-style:italic;font-weight:300;color:var(--brass);font-size:var(--text-lg)}
+    .exp h3{font-size:var(--text-xl);margin:1.25rem 0 .5rem;color:var(--on-ink)}
+    .exp__who{font-size:var(--text-xs);letter-spacing:.16em;text-transform:uppercase;color:var(--on-ink-muted)}
+    .exp p.d{margin:1.25rem 0 1.5rem;font-size:var(--text-sm)}
+    .exp ul{list-style:none;display:grid;gap:.55rem;margin-bottom:2rem;font-size:var(--text-sm);color:var(--on-ink)}
+    .exp li{display:flex;gap:.65rem}
+    .exp li::before{content:'';flex:none;width:5px;height:5px;margin-top:.62em;background:var(--brass);border-radius:50%}
+    .exp__price{margin-top:auto;padding-top:1.5rem;border-top:1px solid var(--line-ink);display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+    .exp__price b{font-family:var(--font-display);font-weight:400;font-size:var(--text-xl);color:var(--on-ink);white-space:nowrap}
+    .exp__price b small{font-size:.55em;font-family:var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--on-ink-muted);margin-right:.35em;vertical-align:middle}
+    .exp__price span{font-size:var(--text-xs);color:var(--on-ink-muted);letter-spacing:.06em;text-align:right}
+    .exp__badge{align-self:flex-start;margin-bottom:1rem;font-size:.6875rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);background:var(--brass);padding:.3rem .7rem;border-radius:999px}
+    @media (max-width:960px){.exp__grid{grid-template-columns:1fr}}
+    .exp__note{margin-top:1.5rem;font-size:var(--text-xs);color:var(--on-ink-muted);letter-spacing:.04em}
+
+    /* Process */
+    .proc__grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2.5rem,6vw,6rem);align-items:start}
+    .proc__img{position:sticky;top:110px}
+    .proc__img img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:2px}
+    .proc__img figcaption{margin-top:.75rem;font-size:var(--text-xs);color:var(--muted);letter-spacing:.06em}
+    .steps{list-style:none;counter-reset:s;margin-top:2.5rem}
+    .step{counter-increment:s;display:grid;grid-template-columns:3.25rem 1fr;gap:1.25rem;padding:1.75rem 0;border-top:1px solid var(--line)}
+    .step:last-child{border-bottom:1px solid var(--line)}
+    .step::before{content:counter(s,decimal-leading-zero);font-family:var(--font-display);font-style:italic;font-weight:300;font-size:var(--text-xl);color:var(--terra);line-height:1}
+    .step h3{font-size:var(--text-lg);margin-bottom:.4rem}
+    .step p{color:var(--muted);font-size:var(--text-sm)}
+    @media (max-width:860px){.proc__grid{grid-template-columns:1fr}.proc__img{position:static}}
+
+    /* Menus */
+    .menus{background:var(--cream)}
+    .menu__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+    .menu{background:var(--paper);border:1px solid var(--line);padding:clamp(1.75rem,3vw,2.5rem) clamp(1.5rem,2.5vw,2.25rem);text-align:center;position:relative}
+    .menu::before{content:'';position:absolute;inset:8px;border:1px solid var(--line);pointer-events:none}
+    .menu__season{font-size:var(--text-xs);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--terra)}
+    .menu h3{font-size:var(--text-xl);margin:.6rem 0 1.5rem;font-style:italic;font-weight:300}
+    .menu dl{display:grid;gap:1.1rem}
+    .menu dt{font-size:.6875rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+    .menu dd{font-family:var(--font-display);font-size:var(--text-base);line-height:1.4;margin-top:.2rem}
+    .menu__orn{width:28px;height:1px;background:var(--brass);margin:0 auto}
+    @media (max-width:960px){.menu__grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
+    .menus__note{text-align:center;margin:2.5rem auto 0;color:var(--muted);font-size:var(--text-sm)}
+
+    /* Included + add-ons */
+    .inc__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,6rem)}
+    .inc h2{margin:.9rem 0 2rem}
+    .inc__list{list-style:none;display:grid;gap:1.25rem}
+    .inc__list li{display:grid;grid-template-columns:1.75rem 1fr;gap:.75rem}
+    .inc__list svg{width:20px;height:20px;color:var(--terra);margin-top:.2rem}
+    .inc__list b{display:block;font-weight:700;font-size:var(--text-base)}
+    .inc__list span{color:var(--muted);font-size:var(--text-sm)}
+    .addons{border:1px solid var(--line);background:var(--cream)}
+    .addon{display:flex;justify-content:space-between;gap:1.5rem;padding:1.25rem 1.5rem;border-top:1px solid var(--line)}
+    .addon:first-of-type{border-top:0}
+    .addon b{display:block;font-weight:700;font-size:var(--text-sm)}
+    .addon span{color:var(--muted);font-size:var(--text-sm)}
+    .addon i{font-style:normal;font-family:var(--font-display);font-size:var(--text-base);white-space:nowrap;color:var(--text)}
+    .addons__h{padding:1.25rem 1.5rem;background:var(--ink);color:var(--on-ink);display:flex;justify-content:space-between;align-items:center}
+    .addons__h h3{font-size:var(--text-lg)}
+    .addons__h span{font-size:var(--text-xs);letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+    @media (max-width:860px){.inc__grid{grid-template-columns:1fr}}
+
+    /* Gallery band */
+    .band{padding:0;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:4px;background:var(--ink)}
+    .band img{width:100%;height:clamp(220px,32vw,460px);object-fit:cover}
+    @media (max-width:700px){.band{grid-template-columns:1fr 1fr}.band img:first-child{grid-column:1/-1}}
+
+    /* Service area */
+    .area__grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2.5rem,6vw,6rem);align-items:center}
+    .area h2{margin:.9rem 0 1.25rem}
+    .regions{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-ink);border:1px solid var(--line-ink)}
+    .region{background:var(--ink);padding:1.5rem}
+    .region b{display:block;font-family:var(--font-display);font-weight:400;font-size:var(--text-lg);color:var(--on-ink);margin-bottom:.35rem}
+    .region span{font-size:var(--text-sm);color:var(--on-ink-muted);line-height:1.5;display:block}
+    .region em{display:inline-block;margin-top:.75rem;font-style:normal;font-size:.6875rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+    @media (max-width:860px){.area__grid{grid-template-columns:1fr}}
+    @media (max-width:480px){.regions{grid-template-columns:1fr}}
+
+    /* FAQ */
+    .faq__grid{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(2.5rem,6vw,6rem)}
+    .faq h2{margin-top:.9rem}
+    details{border-top:1px solid var(--line)}
+    details:last-child{border-bottom:1px solid var(--line)}
+    summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1.5rem;padding:1.4rem 0;font-family:var(--font-display);font-size:var(--text-lg)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'+';font-family:var(--font-body);font-weight:300;font-size:1.5rem;line-height:1;color:var(--terra);transition:transform .25s var(--ease)}
+    details[open] summary::after{transform:rotate(45deg)}
+    details p{padding:0 0 1.5rem;color:var(--muted);font-size:var(--text-sm)}
+    @media (max-width:860px){.faq__grid{grid-template-columns:1fr}}
+
+    /* Inquiry */
+    .inq__grid{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(2.5rem,6vw,6rem);align-items:start}
+    .inq h2{margin:.9rem 0 1.25rem}
+    .inq__aside p+p{margin-top:1rem}
+    .inq__contact{margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line-ink);font-size:var(--text-sm);color:var(--on-ink-muted)}
+    .inq__contact a{color:var(--on-ink);text-underline-offset:3px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.25rem}
+    .f{display:flex;flex-direction:column;gap:.45rem}
+    .f--full{grid-column:1/-1}
+    label,.f legend{font-size:var(--text-xs);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-muted)}
+    input,select,textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(239,232,220,.3);padding:.7rem 0;color:var(--on-ink);font-size:var(--text-base);border-radius:0;transition:border-color .2s}
+    select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23BC9A62' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .25rem center;padding-right:1.5rem}
+    select option{color:var(--text);background:var(--paper)}
+    input::placeholder,textarea::placeholder{color:rgba(239,232,220,.35)}
+    input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--brass)}
+    input[type=date]{color-scheme:dark}
+    textarea{resize:vertical;min-height:110px}
+    fieldset{border:0;grid-column:1/-1}
+    .f legend{margin-bottom:.8rem}
+    .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+    .chip{position:relative;text-transform:none;letter-spacing:0;font-weight:400}
+    .chip input{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
+    .chip span{display:inline-block;padding:.5rem 1rem;border:1px solid rgba(239,232,220,.28);border-radius:999px;font-size:var(--text-sm);color:var(--on-ink-muted);cursor:pointer;transition:all .2s var(--ease)}
+    .chip input:checked+span{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+    .chip input:focus-visible+span{outline:2px solid var(--brass);outline-offset:2px}
+    .honey{position:absolute;left:-9999px}
+    .form__foot{grid-column:1/-1;display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;margin-top:.75rem}
+    .form__foot small{font-size:var(--text-xs);color:var(--on-ink-muted)}
+    .status{grid-column:1/-1;display:none;padding:1rem 1.25rem;font-size:var(--text-sm);border:1px solid var(--line-ink)}
+    .status.ok{display:block;border-color:var(--brass);color:var(--on-ink)}
+    .status.err{display:block;border-color:#C96F5B;color:#F2C9BF}
+    @media (max-width:860px){.inq__grid{grid-template-columns:1fr}}
+    @media (max-width:560px){form{grid-template-columns:1fr}}
+
+    /* Footer */
+    .ftr{background:var(--ink);color:var(--on-ink-muted);border-top:1px solid var(--line-ink);padding:2.5rem 0;font-size:var(--text-xs);letter-spacing:.06em}
+    .ftr__in{line-height:1.9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    .ftr a{color:var(--on-ink-muted);text-decoration:none}
+    .ftr span a{text-decoration:underline;text-underline-offset:3px}
+    .ftr a:hover{color:var(--on-ink)}
+    .ftr__links{display:flex;gap:1.5rem;flex-wrap:wrap}
+
+    /* Reveal */
+    .rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+    .rv.in{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero__img img{animation:none;transform:none}html{scroll-behavior:auto}}
+    :focus-visible{outline:2px solid var(--brass);outline-offset:3px}
   </style>
 </head>
 <body>
-  <!-- Skip Link -->
-  <a href="#main" class="sr-only" style="position:absolute;top:-100%;left:0;padding:1rem;background:var(--color-accent);color:#fff;z-index:200;transition:top 0.2s;" onfocus="this.style.top='0'" onblur="this.style.top='-100%'">Skip to content</a>
-
-  <!-- Header -->
-  <header class="header" id="header">
-    <a href="#" class="header__logo">Christa Wagner</a>
-    <nav class="header__nav" aria-label="Main navigation">
-      <div class="header__nav-links">
-        <a href="#recipes">Recipes</a>
-        <a href="#renovation">Renovation</a>
-        <a href="#about">About</a>
-        <a href="#shop">Shop</a>
-        <a href="private-chef.html">Private Chef</a>
-      </div>
-      <a href="https://www.instagram.com/christaawagner/" target="_blank" rel="noopener noreferrer" class="header__tiktok" aria-label="Follow on Instagram" style="margin-right:8px;">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
-      </a>
-      <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" class="header__tiktok" aria-label="Follow on TikTok">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.88-2.89 2.89 2.89 0 0 1 2.88-2.89c.28 0 .56.04.82.11V9a6.27 6.27 0 0 0-.82-.05A6.34 6.34 0 0 0 3.15 15.3a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.8a8.23 8.23 0 0 0 4.8 1.54V6.89a4.85 4.85 0 0 1-1.04-.2z"/></svg>
-        Follow
-      </a>
-    </nav>
-    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+  <header class="hdr" id="hdr">
+    <div class="wrap hdr__in">
+      <a href="#top" class="hdr__logo" aria-label="Christa's Table home">Christa's <span>Table</span></a>
+      <nav class="hdr__nav" aria-label="Private chef navigation">
+        <a class="l" href="#experiences">Packages</a>
+        <a class="l" href="#menus">Menus</a>
+        <a class="l" href="#area">Service Area</a>
+        <a class="l" href="#faq">FAQ</a>
+        <a class="l l--keep" href="more.html">More</a>
+        <a class="btn btn--terra" href="#inquire">Inquire</a>
+      </nav>
+    </div>
   </header>
 
-  <!-- Mobile Nav Overlay -->
-  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
-    <a href="#recipes" class="mobile-nav-link">Recipes</a>
-    <a href="#renovation" class="mobile-nav-link">Renovation</a>
-    <a href="#about" class="mobile-nav-link">About</a>
-    <a href="#shop" class="mobile-nav-link">Shop</a>
-    <a href="private-chef.html" class="mobile-nav-link">Private Chef</a>
-    <a href="https://www.instagram.com/christaawagner/" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">Instagram</a>
-    <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">TikTok</a>
-  </nav>
-
-  <!-- Hero -->
-  <section class="hero" id="hero">
-    <div class="hero__bg">
-      <img src="assets/hero-bw.jpg" alt="Christa and Mason in Europe" loading="eager" decoding="async" width="1600" height="1000" style="object-position: center 40%;">
-      <div class="hero__overlay"></div>
-    </div>
-    <div class="hero__content">
-      <p class="hero__label reveal">Cooking · Renovating · Living</p>
-      <h1 class="hero__title reveal reveal-delay-1">Good food, old houses, <em>&amp;</em> everything in between.</h1>
-      <p class="hero__subtitle reveal reveal-delay-2">I'm Christa — a home cook, renovation enthusiast, and lover of all things cozy. Welcome to my corner of New England.</p>
-      <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" class="hero__cta reveal reveal-delay-3">
-        Follow Along
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </a>
-    </div>
-  </section>
-
-  <main id="main">
-    <!-- Content Pillars -->
-    <section class="section pillars" id="recipes">
-      <div class="section__container">
-        <div class="section__header reveal">
-          <p class="section__label">What I Share</p>
-          <h2 class="section__title">A little bit of everything good.</h2>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__img"><img src="assets/chef-hero.jpg" alt="Candlelit dinner party table set in a historic New England dining room" width="1800" height="1012" fetchpriority="high"></div>
+      <div class="wrap hero__c">
+        <p class="eyebrow">In-Home Private Chef · Now Booking</p>
+        <h1>A private chef, <em>at your table.</em></h1>
+        <p class="lede">Dinner parties, date nights and celebrations, cooked in your home. Menu, groceries, service and cleanup included. You just host.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--terra" href="#inquire">Check your date
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost" href="#experiences">See packages</a>
         </div>
-        <div class="pillars__grid">
-          <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" class="pillar-card reveal reveal-delay-1">
-            <svg class="pillar-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 2C6.48 2 2 6 2 10c0 2.5 1.5 4.5 3 6v4l3-2c1.2.6 2.6 1 4 1 5.52 0 10-4 10-8S17.52 2 12 2z"/>
-              <path d="M8 10h.01M12 10h.01M16 10h.01"/>
-              <path d="M3 14c0 0 2-1 4-1s4 2 6 2 3-1 4-1"/>
-            </svg>
-            <h3 class="pillar-card__title">Recipes</h3>
-            <p class="pillar-card__desc">From-scratch meals, seasonal favorites, and the recipes my family asks for again and again.</p>
-            <span class="pillar-card__link">
-              Explore
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </span>
-          </a>
-          <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" class="pillar-card reveal reveal-delay-2" id="renovation">
-            <svg class="pillar-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3 21h18"/>
-              <path d="M5 21V7l7-4 7 4v14"/>
-              <path d="M9 21v-6h6v6"/>
-              <rect x="9" y="9" width="2" height="2" rx="0.5"/>
-              <rect x="13" y="9" width="2" height="2" rx="0.5"/>
-            </svg>
-            <h3 class="pillar-card__title">Our Old House</h3>
-            <p class="pillar-card__desc">We're renovating an early 1800s New England home, one room at a time. Follow the journey.</p>
-            <span class="pillar-card__link">
-              Explore
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </span>
-          </a>
-          <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" class="pillar-card reveal reveal-delay-3">
-            <svg class="pillar-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-            </svg>
-            <h3 class="pillar-card__title">Favorites</h3>
-            <p class="pillar-card__desc">Weekly finds, kitchen essentials, home products, and things I genuinely love.</p>
-            <span class="pillar-card__link">
-              Explore
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </span>
-          </a>
+        <div class="hero__meta">
+          <span><b>Greater Providence</b></span>
+          <span><b>Greater Boston</b></span>
+          <span><b>South Shore</b></span>
+          <span><b>Cape Cod</b></span>
         </div>
       </div>
     </section>
 
-    <!-- Featured / Latest -->
-    <section class="section featured">
-      <div class="section__container">
-        <div class="section__header reveal">
-          <p class="section__label">Latest</p>
-          <h2 class="section__title">Fresh from the kitchen & the reno.</h2>
-        </div>
-        <div class="featured__grid">
-          <!-- Large feature card -->
-          <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" class="feature-card reveal reveal-delay-1">
-            <div class="feature-card__image" style="padding:0;">
-              <img src="assets/post-recipe.jpg" alt="Mediterranean chicken bowl" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
-            </div>
-            <div class="feature-card__body">
-              <span class="feature-card__tag">Recipe</span>
-              <h3 class="feature-card__title">Mediterranean Chicken Bowls</h3>
-              <p class="feature-card__desc">Bright, herby, and on the table in under 30 minutes. This has been on repeat all spring — the kind of meal that tastes like you tried way harder than you did.</p>
-              <span class="feature-card__read">
-                Read more
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </span>
-            </div>
-          </a>
-          <!-- Smaller cards -->
-          <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" class="feature-card reveal reveal-delay-2">
-            <div class="feature-card__image" style="padding:0;">
-              <img src="assets/post-renovation.jpg" alt="Hardwood floors revealed under carpet" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
-            </div>
-            <div class="feature-card__body">
-              <span class="feature-card__tag feature-card__tag--sage">Renovation</span>
-              <h3 class="feature-card__title">We Found Hardwood Floors Under the Carpet</h3>
-              <p class="feature-card__desc">Sometimes the best part of an old house is what's hiding underneath. The reveal was worth every blister.</p>
-              <span class="feature-card__read">
-                Read more
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </span>
-            </div>
-          </a>
-          <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" class="feature-card reveal reveal-delay-3">
-            <div class="feature-card__image" style="padding:0;">
-              <img src="assets/post-lifestyle.jpg" alt="Spring favorites flat lay" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
-            </div>
-            <div class="feature-card__body">
-              <span class="feature-card__tag">Lifestyle</span>
-              <h3 class="feature-card__title">This Week's Favorites: Spring Edition</h3>
-              <p class="feature-card__desc">New candle obsession, a farmers market haul, and the linen napkins I can't stop buying.</p>
-              <span class="feature-card__read">
-                Read more
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </span>
-            </div>
-          </a>
-        </div>
+    <!-- Brief bio -->
+    <section class="bio">
+      <div class="wrap bio__in rv">
+        <p class="eyebrow">Meet your chef</p>
+        <p class="bio__text">Hi, I'm Christa, a home cook from North Attleborough who loves feeding people. I'll bring the menu, the groceries and my own kitchen gear, so all you have to do is enjoy the night.</p>
+        <a class="bio__link" href="more.html">Recipes, renovation &amp; more →</a>
       </div>
     </section>
 
-    <!-- About -->
-    <section class="section about" id="about">
-      <div class="section__container">
-        <div class="about__layout">
-          <div class="about__left">
-            <p class="section__label reveal">About</p>
-            <h2 class="about__headline reveal reveal-delay-1">Hi, I'm Christa</h2>
-            <p class="about__text reveal reveal-delay-2">I'm a home cook, renovation enthusiast, and golden retriever mom based in Massachusetts. My fiancé and I are in the middle of restoring our early 1800s New England home — think original hardwood floors, 200-year-old character, and a whole lot of demo days.</p>
-            <p class="about__text reveal reveal-delay-2">When I'm not swinging a hammer or in the kitchen, you'll find me exploring local coffee shops, thrifting for vintage finds, or at the beach with our dog Leo. I started sharing our journey on TikTok, and this site is the next chapter — a place for recipes, renovation updates, and all the things that make this life feel good.</p>
-            <div class="about__social-proof reveal reveal-delay-3">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.88-2.89 2.89 2.89 0 0 1 2.88-2.89c.28 0 .56.04.82.11V9a6.27 6.27 0 0 0-.82-.05A6.34 6.34 0 0 0 3.15 15.3a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.8a8.23 8.23 0 0 0 4.8 1.54V6.89a4.85 4.85 0 0 1-1.04-.2z"/></svg>
-              <span class="about__social-stat">2,500+ followers <span>· 208K likes on TikTok</span></span>
-            </div>
+
+    <!-- Experiences -->
+    <section class="on-ink" id="experiences">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <div>
+            <p class="eyebrow">Packages</p>
+            <h2>Three ways to <em>gather.</em></h2>
           </div>
-          <div class="about__right reveal reveal-delay-2">
-            <div class="about__quote-block">
-              <p class="about__quote">"A place for recipes, renovation updates, and all the things that make this life feel good."</p>
-            </div>
-            <div class="about__values">
-              <span class="about__value-tag">Home Cook</span>
-              <span class="about__value-tag about__value-tag--sage">Renovation</span>
-              <span class="about__value-tag">New England</span>
-              <span class="about__value-tag about__value-tag--sage">Golden Retriever Mom</span>
-              <span class="about__value-tag">Vintage Finds</span>
-              <span class="about__value-tag about__value-tag--sage">Coffee Lover</span>
-            </div>
+          <p>Each one starts with a short call about your night and ends with a menu that feels like it was made for you, because it was.</p>
+        </div>
+        <div class="exp__grid">
+          <article class="exp rv">
+            <span class="exp__n">i.</span>
+            <h3>Table for Two</h3>
+            <p class="exp__who">Date nights · Anniversaries · Proposals</p>
+            <p class="d">An intimate, unhurried evening at home. I cook and serve each course, then quietly slip out so the night stays yours.</p>
+            <ul>
+              <li>Three-course seasonal tasting menu</li>
+              <li>Groceries, cooking and plated service</li>
+              <li>Candlelit table setting</li>
+              <li>Full kitchen cleanup</li>
+            </ul>
+            <div class="exp__price"><b><small>from</small>$425</b><span>for two,<br>all-inclusive</span></div>
+          </article>
+          <article class="exp exp--feat rv">
+            <span class="exp__badge">Most booked</span>
+            <span class="exp__n">ii.</span>
+            <h3>The Dinner Party</h3>
+            <p class="exp__who">6 – 12 guests · Birthdays · Hosting friends</p>
+            <p class="d">The classic. A plated, multi-course dinner for the people you love, so you can actually sit down and enjoy your own party.</p>
+            <ul>
+              <li>Four courses with a welcome bite</li>
+              <li>Menu consult and tasting notes</li>
+              <li>Groceries, cooking and plated service</li>
+              <li>Full kitchen cleanup</li>
+            </ul>
+            <div class="exp__price"><b><small>from</small>$135</b><span>per guest,<br>groceries included</span></div>
+          </article>
+          <article class="exp rv">
+            <span class="exp__n">iii.</span>
+            <h3>Celebrations</h3>
+            <p class="exp__who">Up to 30 guests · Showers · Holidays · Showings</p>
+            <p class="d">Family-style feasts, grazing tables and passed hors d'oeuvres for bigger moments, from bridal showers to holiday open houses.</p>
+            <ul>
+              <li>Family-style, buffet or cocktail format</li>
+              <li>Serving assistant included at 16+ guests</li>
+              <li>Styled serving pieces and display</li>
+              <li>Full kitchen cleanup</li>
+            </ul>
+            <div class="exp__price"><b>Custom</b><span>quote after<br>a quick call</span></div>
+          </article>
+        </div>
+        <p class="exp__note rv">Prices are starting points and include menu planning, groceries, cooking, service and cleanup. Premium ingredients such as caviar, wagyu or lobster are quoted separately. Gratuity is never expected but always appreciated.</p>
+      </div>
+    </section>
+
+    <!-- Promise -->
+    <section class="promise" aria-label="What every booking includes">
+      <div class="wrap promise__row">
+        <div class="promise__i"><b>A custom menu</b><span>Written for your guests, your tastes and the season.</span></div>
+        <div class="promise__i"><b>Market shopping</b><span>Local farms, fishmongers and specialty shops. Groceries included.</span></div>
+        <div class="promise__i"><b>Brings the kitchen</b><span>My own knives, cookware and tools come with me.</span></div>
+        <div class="promise__i"><b>Spotless cleanup</b><span>Your kitchen is left cleaner than I found it.</span></div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="proc">
+      <div class="wrap proc__grid">
+        <figure class="proc__img rv">
+          <img src="assets/chef-market.jpg" alt="Farmers market haul of heirloom carrots, wild mushrooms, local oysters, cheese and bread" width="1800" height="1350" loading="lazy">
+          <figcaption>Shopped the morning of, from local farms and markets whenever possible.</figcaption>
+        </figure>
+        <div class="rv">
+          <p class="eyebrow">How it works</p>
+          <h2>From first message to <em>last bite.</em></h2>
+          <ol class="steps">
+            <li class="step"><div><h3>Tell me about your night</h3><p>Send a quick inquiry with your date, headcount and town. I'll get back to you within 48 hours.</p></div></li>
+            <li class="step"><div><h3>We design the menu</h3><p>A short call about tastes, allergies and the mood you want. You'll get a custom menu to tweak until it's exactly right.</p></div></li>
+            <li class="step"><div><h3>Hold your date</h3><p>A 50% deposit locks in your evening. The balance is due the day of your event.</p></div></li>
+            <li class="step"><div><h3>I shop, cook &amp; serve</h3><p>I arrive about three hours before dinner with groceries and my own equipment, then cook and serve each course in your kitchen.</p></div></li>
+            <li class="step"><div><h3>You wake up to a clean kitchen</h3><p>Dishes done, counters wiped, leftovers wrapped and labeled. No trace but the memory.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menus -->
+    <section class="menus" id="menus">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <div>
+            <p class="eyebrow">Sample menus</p>
+            <h2>A taste of <em>what's possible.</em></h2>
+          </div>
+          <p>Every menu is custom. These are a few I love cooking, to get you dreaming.</p>
+        </div>
+        <div class="menu__grid">
+          <article class="menu rv">
+            <p class="menu__season">Autumn</p>
+            <h3>Harvest in New England</h3>
+            <dl>
+              <div><dt>To start</dt><dd>Whipped ricotta, roasted grapes, local honey &amp; grilled sourdough</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>First</dt><dd>Roasted butternut squash soup, brown butter &amp; sage</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Main</dt><dd>Red wine braised short rib, creamy polenta, gremolata</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Sweet</dt><dd>Apple cider cake with salted caramel &amp; crème fraîche</dd></div>
+            </dl>
+          </article>
+          <article class="menu rv">
+            <p class="menu__season">Summer</p>
+            <h3>Coastal Supper</h3>
+            <dl>
+              <div><dt>To start</dt><dd>Local oysters, mignonette &amp; lemon</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>First</dt><dd>Heirloom tomato salad, burrata, basil oil &amp; flaky salt</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Main</dt><dd>Seared scallops, sweet corn purée, brown butter &amp; chive</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Sweet</dt><dd>Blueberry galette with vanilla bean mascarpone</dd></div>
+            </dl>
+          </article>
+          <article class="menu rv">
+            <p class="menu__season">Winter</p>
+            <h3>Fireside Italian</h3>
+            <dl>
+              <div><dt>To start</dt><dd>Marinated olives, prosciutto &amp; aged parmigiano</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>First</dt><dd>Hand-rolled tagliatelle, wild mushrooms, shaved black truffle</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Main</dt><dd>Herb-crusted rack of lamb, crispy potatoes, salsa verde</dd></div>
+              <div class="menu__orn"></div>
+              <div><dt>Sweet</dt><dd>Dark chocolate olive oil torte, whipped cream</dd></div>
+            </dl>
+          </article>
+        </div>
+        <p class="menus__note rv">Vegetarian, gluten-free and dairy-free menus are always welcome. Just tell me when you inquire.</p>
+      </div>
+    </section>
+
+    <!-- Included / add-ons -->
+    <section class="inc">
+      <div class="wrap inc__grid">
+        <div class="rv">
+          <p class="eyebrow">Always included</p>
+          <h2>Nothing to buy, <em>nothing to wash.</em></h2>
+          <ul class="inc__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>Menu design &amp; consultation</b><span>A custom menu with revisions until it feels right.</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>All grocery shopping</b><span>Sourced locally when possible, delivered by me the day of.</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>My own cookware &amp; tools</b><span>Knives, pans, boards and prep gear all travel with me. Your cabinets stay untouched.</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>Cooking &amp; plated service</b><span>Every course cooked fresh in your kitchen and served at the table.</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>Full kitchen cleanup</b><span>Dishes, counters, stovetop. Leftovers wrapped and labeled.</span></div></li>
+          </ul>
+        </div>
+        <div class="rv">
+          <div class="addons">
+            <div class="addons__h"><h3>Make it extra</h3><span>Add-ons</span></div>
+            <div class="addon"><div><b>The No-Dish Dinner</b><span>I bring handmade plates, glassware, flatware and linens, then pack them up dirty and take them home.</span></div><i>$15 / guest</i></div>
+            <div class="addon"><div><b>Tablescape &amp; florals</b><span>Seasonal centerpiece, taper candles and styled place settings.</span></div><i>from $175</i></div>
+            <div class="addon"><div><b>Cocktail hour</b><span>Three passed hors d'oeuvres before guests sit down.</span></div><i>$22 / guest</i></div>
+            <div class="addon"><div><b>Wine pairing guide</b><span>A curated bottle list matched to each course, ready for you to pick up.</span></div><i>$75</i></div>
+            <div class="addon"><div><b>Serving assistant</b><span>An extra pair of hands for drinks, clearing and pacing.</span></div><i>$45 / hr</i></div>
+            <div class="addon"><div><b>Next-morning brunch box</b><span>Quiche, fruit, pastries and coffee cake, left in your fridge for the morning after.</span></div><i>from $95</i></div>
+            <div class="addon"><div><b>Cook-along lesson</b><span>Learn one dish hands-on while I cook. Great for date nights.</span></div><i>$85</i></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Private Chef feature -->
-    <section class="chef-feature" id="private-chef" aria-labelledby="chefTitle">
-      <div class="chef-feature__grid">
-        <div class="chef-feature__img"><img src="assets/chef-hero.jpg" alt="Candlelit dinner party table set for guests" loading="lazy" decoding="async" width="1800" height="1012"></div>
-        <div class="chef-feature__body">
-          <p class="chef-feature__label">New · Christa's Table</p>
-          <h2 class="chef-feature__title" id="chefTitle">A private chef, <em>at your table.</em></h2>
-          <p class="chef-feature__text">Dinner parties, date nights and celebrations, cooked in your home. I plan the menu, shop the market, cook, serve and leave your kitchen spotless. You just host.</p>
-          <ul class="chef-feature__list"><li>Custom menus</li><li>Groceries included</li><li>I bring my own kitchen</li><li>Zero cleanup</li></ul>
-          <div class="chef-feature__ctas">
-            <a class="chef-feature__btn" href="private-chef.html#inquire">Check your date</a>
-            <a class="chef-feature__link" href="private-chef.html">See experiences &amp; menus</a>
-          </div>
-          <p class="chef-feature__area">Providence · Boston · South Shore · Cape Cod</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Shop -->
-    <section class="section shop" id="shop">
-      <div class="shop__inner">
-        <p class="section__label reveal">The Shop</p>
-        <h2 class="shop__title reveal reveal-delay-1">Good Food <span class="shop__title-amp">&amp;</span> Old Houses</h2>
-        <p class="shop__desc reveal reveal-delay-2">A small, hand-designed collection inspired by our kitchen, our renovation, and this life we're building. Printed on-demand and shipped from the US.</p>
-
-        <div class="shop__grid reveal reveal-delay-2">
-          <a href="https://buy.stripe.com/4gM9ATcHs8wR2PweqK67S00" target="_blank" rel="noopener noreferrer" class="shop__card">
-            <div class="shop__card-img"><img src="assets/product-v2-mug.png" alt="CW monogram ceramic latte mug" loading="lazy"></div>
-            <div class="shop__card-info">
-              <p class="shop__card-name">Signature Mug</p>
-              <p class="shop__card-meta">12oz ceramic latte mug · dishwasher safe</p>
-              <p class="shop__card-price">$22.99</p>
-            </div>
-          </a>
-          <a href="https://buy.stripe.com/9B69ATazk3cx75M5Ue67S01" target="_blank" rel="noopener noreferrer" class="shop__card">
-            <div class="shop__card-img"><img src="assets/product-v2-tote.png" alt="CW monogram canvas tote bag" loading="lazy"></div>
-            <div class="shop__card-info">
-              <p class="shop__card-name">Market Tote</p>
-              <p class="shop__card-meta">All-over print canvas tote</p>
-              <p class="shop__card-price">$24.99</p>
-            </div>
-          </a>
-          <a href="https://buy.stripe.com/00wfZh22O7sN3TA5Ue67S02" target="_blank" rel="noopener noreferrer" class="shop__card">
-            <div class="shop__card-img"><img src="assets/product-v2-crewneck.png" alt="CW monogram sandshell crewneck sweatshirt" loading="lazy"></div>
-            <div class="shop__card-info">
-              <p class="shop__card-name">Cozy Crewneck</p>
-              <p class="shop__card-meta">Lane Seven premium · unisex S–3XL</p>
-              <p class="shop__card-price">$44.99</p>
-            </div>
-          </a>
-          <a href="https://buy.stripe.com/14AdR9ePA3cx4XEbey67S03" target="_blank" rel="noopener noreferrer" class="shop__card">
-            <div class="shop__card-img"><img src="assets/product-v2-apron.png" alt="CW monogram embroidered kitchen apron" loading="lazy"></div>
-            <div class="shop__card-info">
-              <p class="shop__card-name">Kitchen Apron</p>
-              <p class="shop__card-meta">Embroidered · adjustable strap</p>
-              <p class="shop__card-price">$29.99</p>
-            </div>
-          </a>
-        </div>
-
-        <p class="shop__footnote reveal reveal-delay-3">Free US shipping on orders over $50 &middot; Printed on-demand, made just for you</p>
-      </div>
-    </section>
-
-    <!-- Divider -->
-    <div class="divider">
-      <div class="divider__line"></div>
+    <!-- Gallery band -->
+    <div class="band" aria-hidden="true">
+      <img src="assets/chef-table.jpg" alt="" width="1350" height="1800" loading="lazy" style="object-position:center 70%">
+      <img src="assets/chef-kit.jpg" alt="" width="1800" height="1350" loading="lazy">
+      <img src="assets/chef-plating.jpg" alt="" width="1800" height="1350" loading="lazy" style="object-position:60% center">
     </div>
 
-    <!-- Connect -->
-    <section class="section connect">
-      <div class="connect__inner">
-        <p class="section__label reveal">Say Hi</p>
-        <h2 class="connect__title reveal reveal-delay-1">Let's Connect</h2>
-        <p class="connect__subtitle reveal reveal-delay-1">Come hang out — I share new recipes, reno updates, and daily life on Instagram and TikTok.</p>
-        <div class="connect__links reveal reveal-delay-2">
-          <a href="https://www.instagram.com/christaawagner/" target="_blank" rel="noopener noreferrer" class="connect__link connect__link--primary">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
-            Follow on Instagram
-          </a>
-          <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" class="connect__link connect__link--primary">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.88-2.89 2.89 2.89 0 0 1 2.88-2.89c.28 0 .56.04.82.11V9a6.27 6.27 0 0 0-.82-.05A6.34 6.34 0 0 0 3.15 15.3a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.8a8.23 8.23 0 0 0 4.8 1.54V6.89a4.85 4.85 0 0 1-1.04-.2z"/></svg>
-            Follow on TikTok
-          </a>
-          <a href="mailto:wagnerchristaa@gmail.com" class="connect__link connect__link--secondary">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4l-10 8L2 4"/></svg>
-            wagnerchristaa@gmail.com
-          </a>
+    <!-- Service area -->
+    <section class="on-ink area" id="area">
+      <div class="wrap area__grid">
+        <div class="rv">
+          <p class="eyebrow">Service area</p>
+          <h2>Wherever your <em>table</em> is.</h2>
+          <p>I'm based in North Attleborough, right between Providence and Boston, and travel throughout southern New England. Travel is included across most of the region. Cape Cod has a small flat travel fee.</p>
         </div>
+        <div class="regions rv">
+          <div class="region"><b>Greater Providence</b><span>Providence, East Side, Barrington, Cranston, Warwick, East Greenwich, Lincoln &amp; Smithfield</span><em>Travel included</em></div>
+          <div class="region"><b>Greater Boston</b><span>Boston, Brookline, Newton, Wellesley, Needham, Dedham, Dover &amp; the MetroWest</span><em>Travel included</em></div>
+          <div class="region"><b>South Shore &amp; Attleboro</b><span>Hingham, Cohasset, Duxbury, Plymouth, Foxborough, Mansfield, Norfolk &amp; the Attleboros</span><em>Travel included</em></div>
+          <div class="region"><b>Cape Cod</b><span>Falmouth, Sandwich, Barnstable, Osterville, Chatham, Orleans &amp; out to Wellfleet</span><em>+$95 travel</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="wrap faq__grid">
+        <div class="rv">
+          <p class="eyebrow">Good to know</p>
+          <h2>Questions, <em>answered.</em></h2>
+        </div>
+        <div class="rv">
+          <details open><summary>What do I need to have in my kitchen?</summary><p>Just a working stove, oven, sink and a little fridge space. I bring my own knives, pans, boards, tools and prep containers. If you'd like me to bring plates and glassware too, add the No-Dish Dinner.</p></details>
+          <details><summary>How far in advance should I book?</summary><p>Two to three weeks is ideal. Weekends between November and January, and summer weekends on the Cape, fill up fast, so reach out early for those. Last-minute dates sometimes open up, so it never hurts to ask.</p></details>
+          <details><summary>Can you handle allergies and dietary needs?</summary><p>Absolutely. Gluten-free, dairy-free, vegetarian, pescatarian, kid-friendly and specific allergies can all be planned into the menu from the start. Please share every allergy when you inquire so I can plan shopping and prep around it.</p></details>
+          <details><summary>Is there a minimum?</summary><p>Table for Two is designed for two guests. Dinner Parties start at six guests, and Celebrations are quoted for groups of about 13 to 30.</p></details>
+          <details><summary>Do you provide alcohol?</summary><p>I don't sell or serve alcohol. I'm happy to put together a wine pairing guide so you can pick up the right bottles ahead of time, and I'll pour and pace the wine with each course.</p></details>
+          <details><summary>How do payment and cancellations work?</summary><p>A 50% deposit holds your date, and the balance is due the day of the event. Cancel more than 14 days out and your deposit can move to a new date within six months. Inside 14 days, the deposit covers groceries and prep already underway.</p></details>
+          <details><summary>Can I give a dinner as a gift?</summary><p>Yes. Gift dinners make an unforgettable present for anniversaries, new parents and retirements. Note "gift" in your inquiry and I'll send a printed card to give.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inquiry -->
+    <section class="on-ink inq" id="inquire">
+      <div class="wrap inq__grid">
+        <div class="inq__aside rv">
+          <p class="eyebrow">Inquire</p>
+          <h2>Let's plan <em>your night.</em></h2>
+          <p>Tell me a little about what you're imagining. There's no commitment. I'll get back to you within 48 hours with availability and a few menu ideas.</p>
+          <p>Dates are booked first come, first served, so if you have a special night in mind, send it my way early.</p>
+          <div class="inq__contact">Prefer email? <a href="mailto:wagnerchristaa@gmail.com?subject=Christa%27s%20Table%20inquiry">wagnerchristaa@gmail.com</a><br>Follow along on <a href="https://www.instagram.com/christaawagner/" target="_blank" rel="noopener noreferrer">Instagram</a> &amp; <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+        </div>
+        <form id="inqForm" class="rv" novalidate>
+          <div class="f"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required placeholder="Your name"></div>
+          <div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@email.com"></div>
+          <div class="f"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="Optional"></div>
+          <div class="f"><label for="f-type">Experience</label>
+            <select id="f-type" name="experience" required>
+              <option value="" disabled selected>Choose one</option>
+              <option>Table for Two</option>
+              <option>The Dinner Party (6–12)</option>
+              <option>Celebration (13–30)</option>
+              <option>Gift dinner</option>
+              <option>Not sure yet</option>
+            </select></div>
+          <div class="f"><label for="f-date">Date</label><input id="f-date" name="event_date" type="date"></div>
+          <div class="f"><label for="f-guests">Guests</label><input id="f-guests" name="guests" type="number" min="1" max="60" inputmode="numeric" placeholder="e.g. 8"></div>
+          <div class="f f--full"><label for="f-town">Town / city</label><input id="f-town" name="town" placeholder="e.g. Barrington, RI or Wellesley, MA" required></div>
+          <fieldset class="f">
+            <legend>Interested in add-ons?</legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="addons" value="No-Dish Dinner"><span>No-Dish Dinner</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Tablescape & florals"><span>Tablescape &amp; florals</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Cocktail hour"><span>Cocktail hour</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Wine pairing guide"><span>Wine pairing</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Serving assistant"><span>Serving assistant</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Brunch box"><span>Brunch box</span></label>
+              <label class="chip"><input type="checkbox" name="addons" value="Cook-along lesson"><span>Cook-along</span></label>
+            </div>
+          </fieldset>
+          <div class="f f--full"><label for="f-diet">Allergies or dietary needs</label><input id="f-diet" name="dietary" placeholder="e.g. one gluten-free, no shellfish"></div>
+          <div class="f f--full"><label for="f-msg">Tell me about the occasion</label><textarea id="f-msg" name="message" placeholder="What are we celebrating? Any favorite foods or a vibe you're going for?"></textarea></div>
+          <input class="honey" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="status" id="inqStatus" role="status" aria-live="polite"></div>
+          <div class="form__foot">
+            <button class="btn btn--terra" type="submit" id="inqBtn">Send inquiry</button>
+            <small>Replies within 48 hours. No commitment.</small>
+          </div>
+        </form>
       </div>
     </section>
   </main>
 
-  <!-- Subtle 'get your own site' CTA strip -->
-  <aside class="site-cta" aria-label="Creator Shop in a Box">
-    <div class="site-cta__inner">
-      <div class="site-cta__text">
-        <p class="site-cta__label">Like this site?</p>
-        <p class="site-cta__desc">You can get your own just like it. A ready-to-launch merch store for creators — site template, auto-fulfillment, and a 40-page guide.</p>
-      </div>
-      <div class="site-cta__links">
-        <a href="https://buy.stripe.com/eVqaEZcrZe0qasV1xe9Ve00" target="_blank" rel="noopener noreferrer" class="site-cta__btn">
-          <span>DIY Kit</span><strong>$99</strong>
-        </a>
-        <a href="https://buy.stripe.com/7sYdRb4Zxg8y9oRgs89Ve01" target="_blank" rel="noopener noreferrer" class="site-cta__btn site-cta__btn--alt">
-          <span>Done-For-You</span><strong>$299</strong>
-        </a>
-      </div>
-    </div>
-  </aside>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer__inner">
-      <div class="footer__left">
-        <span class="footer__copyright">&copy; 2026 Christa Wagner</span>
-        <span class="footer__credit">Website by <a href="https://palmweb.net" target="_blank" rel="noopener noreferrer">PalmWeb LLC</a> · <a href="https://buy.stripe.com/eVqaEZcrZe0qasV1xe9Ve00" target="_blank" rel="noopener noreferrer" style="color:inherit;">get your own</a></span>
-      </div>
-      <div class="footer__social">
-        <a href="https://www.instagram.com/christaawagner/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
-        </a>
-        <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.88-2.89 2.89 2.89 0 0 1 2.88-2.89c.28 0 .56.04.82.11V9a6.27 6.27 0 0 0-.82-.05A6.34 6.34 0 0 0 3.15 15.3a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.8a8.23 8.23 0 0 0 4.8 1.54V6.89a4.85 4.85 0 0 1-1.04-.2z"/></svg>
-        </a>
+  <footer class="ftr">
+    <div class="wrap ftr__in">
+      <span>© <span id="yr">2026</span> Christa's Table by Christa Wagner · Serving RI, Eastern MA &amp; Cape Cod<br>Website by <a href="https://palmweb.net" target="_blank" rel="noopener noreferrer">PalmWeb LLC</a> · get your own: <a href="https://buy.stripe.com/eVqaEZcrZe0qasV1xe9Ve00" target="_blank" rel="noopener noreferrer">DIY kit</a> · <a href="https://buy.stripe.com/7sYdRb4Zxg8y9oRgs89Ve01" target="_blank" rel="noopener noreferrer">done for you</a></span>
+      <div class="ftr__links">
+        <a href="more.html">More from Christa</a>
+        <a href="more.html#shop">Shop</a>
+        <a href="https://www.instagram.com/christaawagner/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/@christaawagner" target="_blank" rel="noopener noreferrer">TikTok</a>
       </div>
     </div>
   </footer>
 
   <script>
-    /* ===== HEADER SCROLL ===== */
-    (function() {
-      var header = document.getElementById('header');
-      var lastScroll = 0;
-      window.addEventListener('scroll', function() {
-        var currentScroll = window.scrollY;
-        if (currentScroll > 40) {
-          header.classList.add('header--scrolled');
-        } else {
-          header.classList.remove('header--scrolled');
+    (function(){
+      document.getElementById('yr').textContent = new Date().getFullYear();
+      // Header solid on scroll
+      var hdr = document.getElementById('hdr');
+      function onScroll(){ hdr.classList.toggle('is-solid', window.scrollY > 40); }
+      onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+      // Reveal
+      var els = document.querySelectorAll('.rv');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); }, {rootMargin:'0px 0px -8% 0px'});
+        els.forEach(function(el){ io.observe(el); });
+      } else { els.forEach(function(el){ el.classList.add('in'); }); }
+      // Min date = today
+      var d = document.getElementById('f-date');
+      if (d) { var t = new Date(); t.setMinutes(t.getMinutes() - t.getTimezoneOffset()); d.min = t.toISOString().slice(0,10); }
+
+      // Inquiry form -> FormSubmit (emails Mason, CC Christa)
+      var form = document.getElementById('inqForm');
+      var status = document.getElementById('inqStatus');
+      var btn = document.getElementById('inqBtn');
+      var ENDPOINT = 'https://formsubmit.co/ajax/2c08c91cd492501b8392227b7d49ce26';
+      function show(kind, msg){ status.className = 'status ' + kind; status.textContent = msg; }
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        if (form._gotcha.value) { show('ok', "Thank you, your inquiry is on its way."); return; }
+        var req = ['name','email','experience','town'];
+        for (var i=0;i<req.length;i++){
+          var f = form.elements[req[i]];
+          if (!f.value || (f.type==='email' && !/^\S+@\S+\.\S+$/.test(f.value))) {
+            show('err', 'Please add your ' + (req[i]==='town' ? 'town' : req[i]) + ' so I can get back to you.');
+            f.focus(); return;
+          }
         }
-        lastScroll = currentScroll;
-      }, { passive: true });
-    })();
-
-    /* ===== HAMBURGER MENU ===== */
-    (function() {
-      var hamburger = document.getElementById('hamburger');
-      var mobileNav = document.getElementById('mobileNav');
-      var mobileLinks = mobileNav.querySelectorAll('a');
-
-      function toggleMenu() {
-        var isOpen = hamburger.classList.toggle('active');
-        mobileNav.classList.toggle('active');
-        hamburger.setAttribute('aria-expanded', isOpen);
-        hamburger.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
-        document.body.style.overflow = isOpen ? 'hidden' : '';
-      }
-
-      hamburger.addEventListener('click', toggleMenu);
-
-      mobileLinks.forEach(function(link) {
-        link.addEventListener('click', function() {
-          if (mobileNav.classList.contains('active')) {
-            toggleMenu();
-          }
+        var fd = new FormData(form), payload = {};
+        fd.forEach(function(v,k){
+          if (k.charAt(0)==='_') return;
+          if (k==='addons') { payload.addons = payload.addons ? payload.addons + ', ' + v : v; }
+          else if (v) payload[k] = v;
         });
-      });
-
-      /* Close on Escape */
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && mobileNav.classList.contains('active')) {
-          toggleMenu();
-        }
-      });
-    })();
-
-    /* ===== SCROLL REVEAL (IntersectionObserver) ===== */
-    (function() {
-      var reveals = document.querySelectorAll('.reveal');
-      if (!('IntersectionObserver' in window)) {
-        /* Fallback: show all */
-        reveals.forEach(function(el) { el.classList.add('revealed'); });
-        return;
-      }
-
-      var observer = new IntersectionObserver(function(entries) {
-        entries.forEach(function(entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('revealed');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, {
-        threshold: 0.12,
-        rootMargin: '0px 0px -40px 0px'
-      });
-
-      reveals.forEach(function(el) {
-        observer.observe(el);
-      });
-    })();
-
-    /* ===== SMOOTH SCROLL FOR ANCHOR LINKS ===== */
-    (function() {
-      document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
-        anchor.addEventListener('click', function(e) {
-          var href = this.getAttribute('href');
-          if (href === '#') return;
-          var target = document.querySelector(href);
-          if (target) {
-            e.preventDefault();
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }
-        });
+        payload._subject = "Christa's Table inquiry: " + (payload.experience || '') + ' · ' + (payload.name || '');
+        payload._template = 'table';
+        payload._captcha = 'false';
+        payload._cc = 'wagnerchristaa@gmail.com';
+        payload._replyto = payload.email;
+        btn.disabled = true; btn.textContent = 'Sending…';
+        fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(payload)})
+          .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+          .then(function(){
+            show('ok', "Thank you, " + payload.name.split(' ')[0] + "! Your inquiry is on its way. I'll be in touch within 48 hours.");
+            form.reset();
+            if (window.gtag) gtag('event', 'generate_lead', {form: 'private_chef_inquiry'});
+          })
+          .catch(function(){ show('err', 'Something went wrong sending your inquiry. Please email wagnerchristaa@gmail.com directly.'); })
+          .finally(function(){ btn.disabled = false; btn.textContent = 'Send inquiry'; });
       });
     })();
   </script>
